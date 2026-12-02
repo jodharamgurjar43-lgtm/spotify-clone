@@ -62,24 +62,237 @@
   </div>
 </div>
 
+<!-- ===== YOUTUBE API KEY MODAL ===== -->
+<div class="modal-overlay" id="ytKeyModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3><i class="fab fa-youtube" style="color:#ff0000"></i> Full Songs (YouTube API)</h3>
+      <button class="modal-close" onclick="closeYtModal()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body">
+      <p class="modal-desc">Full 3–5 min songs search aur play karne ke liye apni free YouTube Data API v3 key save karein (ya Search bar mein direct YouTube link paste karein):</p>
+      <div class="custom-timer">
+        <input type="text" id="ytApiKeyInput" placeholder="Paste YouTube Data API v3 key..."/>
+        <button onclick="saveYtApiKey()">Save</button>
+      </div>
+      <div id="ytKeyStatus" class="timer-status" style="display:none"></div>
+      <button class="cancel-timer-btn" id="clearYtKeyBtn" onclick="clearYtApiKey()" style="display:none; margin-bottom:14px">
+        <i class="fas fa-trash"></i> Remove Saved Key
+      </button>
+      <ol class="yt-modal-steps">
+        <li>Google Cloud Console par jaayein aur free project banayein.</li>
+        <li><strong>YouTube Data API v3</strong> enable karein.</li>
+        <li>Credentials mein <strong>API Key</strong> create karke yahan paste karein.</li>
+      </ol>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SIGN UP / LOG IN MODAL ===== -->
+<div class="modal-overlay" id="authModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 id="authModalTitle"><i class="fab fa-spotify" style="color:var(--green)"></i> Sign Up for Spotify</h3>
+      <button class="modal-close" onclick="closeAuthModal()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body">
+      <div class="auth-tabs">
+        <button class="auth-tab active" id="tabSignupBtn" onclick="switchAuthTab('signup')">Sign Up</button>
+        <button class="auth-tab" id="tabLoginBtn" onclick="switchAuthTab('login')">Log In</button>
+      </div>
+
+      <form id="signupForm" class="auth-form" onsubmit="return handleSignup(event)">
+        <div class="trial-perk-banner" id="signupTrialBanner">
+          <i class="fas fa-gift"></i>
+          <span>Sign Up karne par <strong>1 Day Free Premium Trial (24 hrs)</strong> bilkul free milega!</span>
+        </div>
+        <div class="form-group">
+          <label for="signupName">Full Name</label>
+          <input type="text" id="signupName" placeholder="Apna naam likhein..." required/>
+        </div>
+        <div class="form-group">
+          <label for="signupPhone">Mobile Number</label>
+          <div class="phone-input-wrap">
+            <span class="phone-prefix">+91</span>
+            <input type="tel" id="signupPhone" inputmode="numeric" maxlength="15" placeholder="10-digit mobile number" required/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="signupEmail">Email Address <span class="label-opt">(Optional)</span></label>
+          <input type="email" id="signupEmail" placeholder="name@example.com"/>
+        </div>
+        <div class="form-group">
+          <label for="signupPassword">Password</label>
+          <input type="password" id="signupPassword" placeholder="Minimum 6 characters" minlength="6" required/>
+        </div>
+        <button type="submit" class="auth-submit-btn">Sign Up &amp; Claim 1-Day Free Trial</button>
+      </form>
+
+      <form id="loginForm" class="auth-form" style="display:none" onsubmit="return handleLogin(event)">
+        <div class="form-group">
+          <label for="loginIdentifier">Mobile Number or Email</label>
+          <input type="text" id="loginIdentifier" placeholder="10-digit mobile ya email daalein" required/>
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" placeholder="Apna password daalein" required/>
+        </div>
+        <button type="submit" class="auth-submit-btn">Log In</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- ===== USER ACCOUNT / PROFILE MODAL ===== -->
+<div class="modal-overlay" id="accountModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3><i class="fas fa-user-circle"></i> Your Account</h3>
+      <button class="modal-close" onclick="closeAccountModal()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body">
+      <div class="account-card">
+        <div class="account-avatar" id="accountAvatar">U</div>
+        <div class="account-meta">
+          <h4 id="accountName">User</h4>
+          <p id="accountPhone">+91 9876543210</p>
+          <p id="accountEmail">user@example.com</p>
+          <span class="plan-badge" id="accountPlanBadge">Free Plan</span>
+        </div>
+      </div>
+      <div class="info-row"><span class="info-label">Mobile Auth</span><span class="info-value" id="accountAuthStatus">Verified</span></div>
+      <div class="info-row"><span class="info-label">Liked Songs</span><span class="info-value" id="accountLikedCount">0</span></div>
+      <div class="info-row"><span class="info-label">Subscription</span><span class="info-value" id="accountPlanDetail">Free (Basic)</span></div>
+      <div class="account-actions">
+        <button class="play-featured-btn" id="accountUpgradeBtn" onclick="closeAccountModal(); openPremiumModal();" style="width:100%; justify-content:center">
+          <i class="fas fa-crown"></i> Upgrade to Premium
+        </button>
+        <button class="cancel-timer-btn" onclick="logoutUser()">
+          <i class="fas fa-sign-out-alt"></i> Log Out
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== PREMIUM & QR PAYMENT MODAL ===== -->
+<div class="modal-overlay" id="premiumModal">
+  <div class="modal modal-wide">
+    <div class="modal-header">
+      <h3><i class="fas fa-crown" style="color:#f5c518"></i> Spotify Premium</h3>
+      <button class="modal-close" onclick="closePremiumModal()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body">
+      <!-- Step 1: Plan Selection -->
+      <div id="premiumPlansStep">
+        <div class="trial-offer-box" id="premiumTrialBox">
+          <div class="trial-offer-text">
+            <strong><i class="fas fa-gift"></i> 1-Day Free Trial</strong>
+            <p id="premiumTrialDesc">New account par 24 ghante ka Premium bilkul free!</p>
+          </div>
+          <button type="button" class="trial-cta-btn" id="premiumTrialBtn" onclick="handlePremiumTrialClick()">Claim Free</button>
+        </div>
+        <p class="modal-desc">Ya neeche apna Premium plan chunein aur UPI QR Code se turant activate karein:</p>
+        <div class="plans-grid">
+          <div class="plan-card" onclick="selectPlan('Mini', 29, '1 Week')">
+            <div class="plan-top">
+              <span class="plan-name">Mini</span>
+              <span class="plan-price">₹29<small>/wk</small></span>
+            </div>
+            <p class="plan-sub">Mobile-friendly ad-free listening • 7 days</p>
+            <button class="plan-select-btn" type="button">Pay via QR</button>
+          </div>
+          <div class="plan-card featured" onclick="selectPlan('Individual', 119, '1 Month')">
+            <span class="plan-tag">POPULAR</span>
+            <div class="plan-top">
+              <span class="plan-name">Individual</span>
+              <span class="plan-price">₹119<small>/mo</small></span>
+            </div>
+            <p class="plan-sub">1 account • High quality &amp; offline badge</p>
+            <button class="plan-select-btn" type="button">Pay via QR</button>
+          </div>
+          <div class="plan-card" onclick="selectPlan('Duo', 149, '1 Month')">
+            <div class="plan-top">
+              <span class="plan-name">Duo</span>
+              <span class="plan-price">₹149<small>/mo</small></span>
+            </div>
+            <p class="plan-sub">2 Premium accounts • Shared playlists</p>
+            <button class="plan-select-btn" type="button">Pay via QR</button>
+          </div>
+          <div class="plan-card" onclick="selectPlan('Family', 179, '1 Month')">
+            <div class="plan-top">
+              <span class="plan-name">Family</span>
+              <span class="plan-price">₹179<small>/mo</small></span>
+            </div>
+            <p class="plan-sub">Up to 6 accounts • Kids &amp; Family mix</p>
+            <button class="plan-select-btn" type="button">Pay via QR</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2: UPI QR Code Payment -->
+      <div id="premiumQrStep" style="display:none">
+        <div class="qr-summary">
+          <div>
+            <span class="qr-plan-label">Selected Plan</span>
+            <h4 id="qrPlanTitle">Individual (1 Month)</h4>
+          </div>
+          <div class="qr-amount" id="qrPlanAmount">₹119</div>
+        </div>
+
+        <div class="qr-box">
+          <img id="upiQrImg" class="qr-img" alt="UPI Payment QR Code"/>
+          <canvas id="upiQrCanvas" width="180" height="180" style="display:none"></canvas>
+          <p class="qr-scan-hint">GPay, PhonePe, Paytm ya kisi bhi UPI app se scan karein</p>
+          <div class="upi-id-row">
+            <span id="upiIdText">spotifyclone@upi</span>
+            <button type="button" class="upi-copy-btn" onclick="copyUpiId()"><i class="fas fa-copy"></i> Copy</button>
+          </div>
+        </div>
+
+        <div class="form-group" style="margin-bottom:12px">
+          <label for="upiRefInput">UPI Transaction / UTR ID (Optional Demo)</label>
+          <input type="text" id="upiRefInput" placeholder="e.g. 432189012345"/>
+        </div>
+
+        <p class="qr-demo-note">ℹ️ Demo Checkout: Scan ya test payment ke baad neeche click karke Premium activate karein.</p>
+
+        <div class="qr-actions">
+          <button type="button" class="outline-btn sm" onclick="backToPlans()"><i class="fas fa-arrow-left"></i> Back</button>
+          <button type="button" class="play-featured-btn" id="confirmPaymentBtn" onclick="confirmQrPayment()" style="flex:1; justify-content:center; padding:11px 18px; font-size:14px">
+            <i class="fas fa-check-circle"></i> I Have Paid • Activate
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <!-- ===== APP ===== -->
 <div class="app">
+  <div class="sidebar-backdrop" id="sidebarBackdrop" onclick="closeSidebar()"></div>
 
   <!-- SIDEBAR -->
-  <aside class="sidebar">
-    <div class="logo">
-      <svg viewBox="0 0 167 50" class="spotify-logo">
-        <path d="M83.996 0.277C37.747 0.277 0.253 37.77 0.253 84.019c0 46.252 37.494 83.741 83.743 83.741 46.254 0 83.744-37.489 83.744-83.741 0-46.246-37.49-83.738-83.744-83.738v-.004zm38.404 120.78a5.217 5.217 0 01-7.18 1.73c-19.662-12.01-44.414-14.73-73.564-8.07a5.222 5.222 0 01-6.249-3.93 5.213 5.213 0 013.926-6.25c31.9-7.291 59.263-4.15 81.337 9.34 2.46 1.51 3.24 4.72 1.73 7.18zm10.25-22.805c-1.89 3.075-5.91 4.045-8.98 2.155-22.51-13.839-56.823-17.846-83.448-9.764-3.453 1.043-7.1-.903-8.148-4.35a6.538 6.538 0 014.354-8.143c30.413-9.228 68.222-4.758 94.072 11.127 3.07 1.89 4.04 5.91 2.15 8.976v-.001zm.88-23.744c-26.99-16.031-71.52-17.505-97.289-9.684-4.138 1.255-8.514-1.081-9.768-5.219a7.835 7.835 0 015.221-9.771c29.581-8.98 78.756-7.245 109.83 11.202a7.823 7.823 0 012.74 10.733c-2.2 3.722-7.02 4.949-10.73 2.739z"/>
-      </svg>
+  <aside class="sidebar" id="sidebar" aria-label="Primary Navigation">
+    <div class="sidebar-top-row">
+      <div class="logo">
+        <svg viewBox="0 0 168 168" class="spotify-logo" aria-hidden="true">
+          <path d="M83.996 0.277C37.747 0.277 0.253 37.77 0.253 84.019c0 46.252 37.494 83.741 83.743 83.741 46.254 0 83.744-37.489 83.744-83.741 0-46.246-37.49-83.738-83.744-83.738v-.004zm38.404 120.78a5.217 5.217 0 01-7.18 1.73c-19.662-12.01-44.414-14.73-73.564-8.07a5.222 5.222 0 01-6.249-3.93 5.213 5.213 0 013.926-6.25c31.9-7.291 59.263-4.15 81.337 9.34 2.46 1.51 3.24 4.72 1.73 7.18zm10.25-22.805c-1.89 3.075-5.91 4.045-8.98 2.155-22.51-13.839-56.823-17.846-83.448-9.764-3.453 1.043-7.1-.903-8.148-4.35a6.538 6.538 0 014.354-8.143c30.413-9.228 68.222-4.758 94.072 11.127 3.07 1.89 4.04 5.91 2.15 8.976v-.001zm.88-23.744c-26.99-16.031-71.52-17.505-97.289-9.684-4.138 1.255-8.514-1.081-9.768-5.219a7.835 7.835 0 015.221-9.771c29.581-8.98 78.756-7.245 109.83 11.202a7.823 7.823 0 012.74 10.733c-2.2 3.722-7.02 4.949-10.73 2.739z"/>
+        </svg>
+        <span class="logo-text">Spotify</span>
+      </div>
+      <button class="sidebar-close-btn" onclick="closeSidebar()" aria-label="Close Menu">
+        <i class="fas fa-times"></i>
+      </button>
     </div>
 
     <nav class="nav-links">
-      <a href="#" class="nav-item active" onclick="showView('home',this)"><i class="fas fa-home"></i> Home</a>
-      <a href="#" class="nav-item" onclick="showView('search',this)"><i class="fas fa-search"></i> Search</a>
-      <a href="#" class="nav-item" onclick="showView('library',this)"><i class="fas fa-book"></i> Your Library</a>
-      <a href="#" class="nav-item" onclick="showView('liked',this)"><i class="fas fa-heart"></i> Liked Songs</a>
-      <a href="#" class="nav-item" onclick="showView('queue',this)"><i class="fas fa-list"></i> Queue</a>
-      <a href="#" class="nav-item" onclick="showView('lyrics',this)"><i class="fas fa-music"></i> Lyrics</a>
+      <a href="#" class="nav-item active" data-nav="home" onclick="return showView('home',this)"><i class="fas fa-home"></i> Home</a>
+      <a href="#" class="nav-item" data-nav="search" onclick="return showView('search',this)"><i class="fas fa-search"></i> Search</a>
+      <a href="#" class="nav-item" data-nav="library" onclick="return showView('library',this)"><i class="fas fa-book"></i> Your Library</a>
+      <a href="#" class="nav-item" data-nav="liked" onclick="return showView('liked',this)"><i class="fas fa-heart"></i> Liked Songs</a>
+      <a href="#" class="nav-item" data-nav="queue" onclick="return showView('queue',this)"><i class="fas fa-list"></i> Queue</a>
+      <a href="#" class="nav-item" data-nav="lyrics" onclick="return showView('lyrics',this)"><i class="fas fa-music"></i> Lyrics</a>
     </nav>
 
     <div class="sidebar-divider"></div>
@@ -90,24 +303,28 @@
         <button class="add-btn" onclick="showToast('Playlist created! 🎵','success')"><i class="fas fa-plus"></i></button>
       </div>
       <ul class="playlist-list">
-        <li onclick="playSong(0)">Today's Top Hits</li>
-        <li onclick="playSong(10)">📻 90s Evergreen Bollywood</li>
-        <li onclick="playSong(11)">❤️ 90s Romantic Hits</li>
-        <li onclick="playSong(12)">Jo Jeeta Wohi Sikandar</li>
-        <li onclick="playSong(2)">Chill Vibes</li>
-        <li onclick="playSong(4)">Workout Beats</li>
-        <li onclick="playSong(1)">Late Night Drive</li>
-        <li onclick="playSong(5)">Indian Hits 🎵</li>
-        <li onclick="playSong(6)">Party Starters</li>
+        <li onclick="playSong(0); closeSidebar();">Bollywood Top Hits</li>
+        <li onclick="playSong(10); closeSidebar();">📻 90s Evergreen Bollywood</li>
+        <li onclick="playSong(1); closeSidebar();">❤️ Arijit Singh Special</li>
+        <li onclick="playSong(11); closeSidebar();">Jo Jeeta Wohi Sikandar</li>
+        <li onclick="playSong(3); closeSidebar();">Sonu Nigam Classics</li>
+        <li onclick="playSong(5); closeSidebar();">KK Romantic Hits</li>
+        <li onclick="playSong(6); closeSidebar();">Sufi &amp; Soul</li>
+        <li onclick="playSong(9); closeSidebar();">Veer-Zaara &amp; YRF</li>
+        <li onclick="playSong(15); closeSidebar();">Kumar Sanu Evergreen</li>
       </ul>
     </div>
 
-    <!-- Theme + Timer -->
+    <!-- Theme + Timer + YouTube -->
     <div class="sidebar-bottom">
+      <button class="sidebar-tool-btn" onclick="openYtModal(); closeSidebar();" title="YouTube Full-Song Settings">
+        <i class="fab fa-youtube" style="color:#ff4444"></i> Full Songs (YT)
+        <span class="timer-badge" id="ytKeyBadge" style="display:none">ON</span>
+      </button>
       <button class="sidebar-tool-btn" onclick="toggleTheme()" title="Toggle Theme">
         <i class="fas fa-moon" id="themeIcon"></i> <span id="themeLabel">Dark Mode</span>
       </button>
-      <button class="sidebar-tool-btn" onclick="openSleepModal()" title="Sleep Timer">
+      <button class="sidebar-tool-btn" onclick="openSleepModal(); closeSidebar();" title="Sleep Timer">
         <i class="fas fa-moon"></i> Sleep Timer
         <span class="timer-badge" id="timerBadge" style="display:none"></span>
       </button>
@@ -119,16 +336,22 @@
 
     <!-- TOP BAR -->
     <div class="topbar">
+      <button class="menu-toggle-btn" id="menuToggleBtn" onclick="toggleSidebar()" aria-label="Open Menu">
+        <i class="fas fa-bars"></i>
+      </button>
       <div class="nav-arrows">
-        <button class="arrow-btn" onclick="history.back()"><i class="fas fa-chevron-left"></i></button>
-        <button class="arrow-btn" onclick="history.forward()"><i class="fas fa-chevron-right"></i></button>
+        <button class="arrow-btn" onclick="history.back()" aria-label="Back"><i class="fas fa-chevron-left"></i></button>
+        <button class="arrow-btn" onclick="history.forward()" aria-label="Forward"><i class="fas fa-chevron-right"></i></button>
       </div>
       <div class="search-bar" id="searchBarWrap">
         <i class="fas fa-search search-icon"></i>
-        <input type="text" id="searchInput" placeholder="Search songs, artists, albums..." oninput="handleSearch(this.value)" onfocus="showView('search', document.querySelector('[data-view=search]'))"/>
+        <input type="text" id="searchInput" placeholder="Search songs, artists, or paste YouTube URL..." oninput="handleSearch(this.value)" onfocus="showView('search', document.querySelector('[data-nav=search]'))"/>
       </div>
-      <div class="topbar-right">
-        <button class="signup-btn">Sign Up</button>
+      <div class="topbar-right" id="topbarAuth">
+        <button class="premium-pill-btn" id="premiumBtn" onclick="openPremiumModal()" title="Spotify Premium">
+          <i class="fas fa-crown"></i> <span>Premium</span>
+        </button>
+        <button class="signup-btn" id="authBtn" onclick="handleAuthBtnClick()">Sign Up</button>
       </div>
     </div>
 
@@ -136,14 +359,14 @@
     <div class="view active" id="homeView">
       <div class="banner">
         <div class="banner-text">
-          <p class="banner-sub">🎵 Featured Playlist</p>
-          <h1 class="banner-title">Good Evening 🌙</h1>
-          <p class="banner-desc">The hottest tracks right now. Enjoy!</p>
+          <p class="banner-sub">🎵 Pure Hindi Playlist</p>
+          <h1 class="banner-title">Bollywood Hits 🌙</h1>
+          <p class="banner-desc">100% Full Hindi Songs &amp; 90s Evergreen Classics!</p>
           <div class="banner-btns">
             <button class="play-featured-btn" onclick="playSong(0)">
               <i class="fas fa-play"></i> Play All
             </button>
-            <button class="outline-btn" onclick="showView('liked', document.querySelector('[data-view=liked]'))">
+            <button class="outline-btn" onclick="showView('liked', document.querySelector('[data-nav=liked]'))">
               <i class="fas fa-heart"></i> Liked Songs
             </button>
           </div>
@@ -162,7 +385,7 @@
 
       <div class="section-title" style="margin-top:28px">
         Popular Songs
-        <button class="see-all-btn" onclick="showView('library',document.querySelector('[data-view=library]'))">See all</button>
+        <button class="see-all-btn" onclick="showView('library',document.querySelector('[data-nav=library]'))">See all</button>
       </div>
       <table class="songs-table">
         <thead>
@@ -279,20 +502,22 @@
       <span id="playerTitle" class="player-title">Select a Song</span>
       <span id="playerArtist" class="player-artist">Artist</span>
     </div>
-    <button class="like-btn" id="likeBtn" onclick="toggleLike()"><i class="far fa-heart"></i></button>
-    <button class="like-btn" onclick="showView('lyrics',document.querySelector('[data-view=lyrics]'))" title="Show Lyrics"><i class="fas fa-align-left"></i></button>
+    <div class="player-left-actions">
+      <button class="like-btn" id="likeBtn" onclick="toggleLike()" aria-label="Like Song"><i class="far fa-heart"></i></button>
+      <button class="like-btn" onclick="showView('lyrics',document.querySelector('[data-nav=lyrics]'))" title="Show Lyrics" aria-label="Show Lyrics"><i class="fas fa-align-left"></i></button>
+    </div>
   </div>
 
   <!-- Center -->
   <div class="player-center">
     <div class="controls">
-      <button class="ctrl-btn" id="shuffleBtn" onclick="toggleShuffle()" title="Shuffle"><i class="fas fa-random"></i></button>
-      <button class="ctrl-btn" onclick="prevSong()" title="Previous"><i class="fas fa-step-backward"></i></button>
-      <button class="play-pause-btn" id="playPauseBtn" onclick="togglePlay()">
+      <button class="ctrl-btn" id="shuffleBtn" onclick="toggleShuffle()" title="Shuffle" aria-label="Shuffle"><i class="fas fa-random"></i></button>
+      <button class="ctrl-btn" onclick="prevSong()" title="Previous" aria-label="Previous"><i class="fas fa-step-backward"></i></button>
+      <button class="play-pause-btn" id="playPauseBtn" onclick="togglePlay()" aria-label="Play or Pause">
         <i class="fas fa-play" id="playIcon"></i>
       </button>
-      <button class="ctrl-btn" onclick="nextSong()" title="Next"><i class="fas fa-step-forward"></i></button>
-      <button class="ctrl-btn" id="repeatBtn" onclick="toggleRepeat()" title="Repeat"><i class="fas fa-redo"></i></button>
+      <button class="ctrl-btn" onclick="nextSong()" title="Next" aria-label="Next"><i class="fas fa-step-forward"></i></button>
+      <button class="ctrl-btn" id="repeatBtn" onclick="toggleRepeat()" title="Repeat" aria-label="Repeat"><i class="fas fa-redo"></i></button>
     </div>
     <div class="progress-container">
       <span id="currentTime" class="time">0:00</span>
@@ -309,19 +534,46 @@
   <div class="player-right">
     <!-- Visualizer -->
     <canvas id="visualizer" width="80" height="40"></canvas>
-    <button class="ctrl-btn" onclick="toggleMute()" title="Mute"><i class="fas fa-volume-up" id="volumeIcon"></i></button>
+    <button class="ctrl-btn" onclick="toggleMute()" title="Mute" aria-label="Mute"><i class="fas fa-volume-up" id="volumeIcon"></i></button>
     <div class="volume-wrap">
-      <input type="range" id="volumeBar" min="0" max="100" value="70" oninput="changeVolume(this.value)"/>
+      <input type="range" id="volumeBar" min="0" max="100" value="70" oninput="changeVolume(this.value)" aria-label="Volume"/>
     </div>
-    <button class="ctrl-btn" onclick="openSleepModal()" title="Sleep Timer" id="sleepTimerBtn">
+    <button class="ctrl-btn" onclick="openSleepModal()" title="Sleep Timer" id="sleepTimerBtn" aria-label="Sleep Timer">
       <i class="fas fa-moon"></i>
     </button>
-    <button class="ctrl-btn" onclick="showView('queue',document.querySelector('[data-view=queue]'))" title="Queue">
+    <button class="ctrl-btn" onclick="showView('queue',document.querySelector('[data-nav=queue]'))" title="Queue" aria-label="Queue">
       <i class="fas fa-list"></i>
     </button>
   </div>
 </footer>
 
+<!-- ===== MOBILE BOTTOM NAV ===== -->
+<nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+  <button class="mobile-nav-item active" data-nav="home" onclick="showView('home', this)">
+    <i class="fas fa-home"></i>
+    <span>Home</span>
+  </button>
+  <button class="mobile-nav-item" data-nav="search" onclick="showView('search', this)">
+    <i class="fas fa-search"></i>
+    <span>Search</span>
+  </button>
+  <button class="mobile-nav-item" data-nav="library" onclick="showView('library', this)">
+    <i class="fas fa-book"></i>
+    <span>Library</span>
+  </button>
+  <button class="mobile-nav-item" data-nav="liked" onclick="showView('liked', this)">
+    <i class="fas fa-heart"></i>
+    <span>Liked</span>
+  </button>
+  <button class="mobile-nav-item" data-nav="queue" onclick="showView('queue', this)">
+    <i class="fas fa-list"></i>
+    <span>Queue</span>
+  </button>
+</nav>
+
+<div class="yt-player-wrap" aria-hidden="true">
+  <div id="ytPlayer"></div>
+</div>
 <audio id="audioPlayer"></audio>
 <script src="script.js"></script>
 </body>

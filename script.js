@@ -1,25 +1,21 @@
-/* ===== SONGS DATA ===== */
+/* ===== SONGS DATA (100% Pure Full Hindi Songs) ===== */
 const songs = [
-  { id:0, title:"Blinding Lights", artist:"The Weeknd", album:"After Hours", duration:"3:20", cover:"https://picsum.photos/seed/song1/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3", lyrics:`Ooh\nI've been tryna call\nI've been on my own for long enough\nMaybe you can show me how to love, maybe\n\nI'm going through withdrawals\nYou don't even have to do too much\nYou can turn me on with just a touch, baby\n\nI look around and\nSin City's cold and empty\nNo one's around to judge me\nI can't see clearly when you're gone\n\nI said, ooh, I'm blinded by the lights\nNo, I can't sleep until I feel your touch\nI said, ooh, I'm drowning in the night\nOh, when I'm like this, you're the one I trust` },
-  { id:1, title:"Shape of You", artist:"Ed Sheeran", album:"÷ (Divide)", duration:"3:54", cover:"https://picsum.photos/seed/song2/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3", lyrics:`The club isn't the best place to find a lover\nSo the bar is where I go\nMe and my friends at the table doing shots\nDrinking faster and then we talk slow\n\nAnd you come over and start up a conversation with just me\nAnd trust me I'll give it a chance now\nTake my hand, stop, put Van the Man on the jukebox\nAnd then we start to dance, and now I'm singing like\n\nGirl, you know I want your love\nYour love was handmade for somebody like me\nCome on now, follow my lead\nI may be crazy, don't mind me\n\nSay, boy, let's not talk too much\nGrab on my waist and put that body on me\nCome on now, follow my lead\nCome, come on now, follow my lead` },
-  { id:2, title:"Dance Monkey", artist:"Tones and I", album:"The Kids Are Coming", duration:"3:29", cover:"https://picsum.photos/seed/song3/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3", lyrics:`They say, oh my god I see the way you shine\nTake your hand, my dear, and place them both in mine\nYou know you stopped me dead while I was passing by\nAnd now I beg to see you dance just one more time\n\nOoh I see you, see you, see you every time\nAnd oh my I, I, I like your style\nYou, you make me, make me, make me wanna cry\nAnd now I beg to see you dance just one more time\n\nSo they say\nDance for me, dance for me, dance for me, oh, oh, oh\nI've never seen anybody do the things you do before\nThey say move for me, move for me, move for me, ay, ay, ay\nAnd when you're done I'll make you do it all again` },
-  { id:3, title:"Rockstar", artist:"Post Malone ft. 21 Savage", album:"Beerbongs & Bentleys", duration:"3:38", cover:"https://picsum.photos/seed/song4/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3", lyrics:`Ayy, I've been fuckin' hoes and poppin' pillies\nMan, I feel just like a rockstar, ayy, ayy\nAll my brothers got that gas\nAnd they always be smokin' like a Rasta\nFuckin' with me, call up on a Uzi\nAnd show up, man them boys don't want no problem, ayy, ayy\nJealous 'cause I'm out here gettin' commas\nAyy, ayy, I'm like damn, it's hard at the top\n\nEvery day I'm on the grind, never give up\nThat's the motto, I'm that diamond in the rough\nI know, I know, I never fold up\nI'm on another level bro, they can't hold us\n\nI been in the hills fuckin' superstars\nFeelin' like a popstar\nDrinking Henny, bad bitches jumping off of stripper poles` },
-  { id:4, title:"Levitating", artist:"Dua Lipa", album:"Future Nostalgia", duration:"3:23", cover:"https://picsum.photos/seed/song5/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3", lyrics:`If you wanna run away with me, I know a galaxy\nAnd I can take you for a ride\nI had a premonition that we fell into a rhythm\nWhere the music don't stop for life\n\nGlitter in the sky, glitter in my eyes\nShining just the way I like\nIf you're feeling like you need a little bit of company\nYou met me at the perfect time\n\nYou want me, I want you, baby\nMy sugarboo, I'm levitating\nThe Milky Way, we're renegading\nYeah, yeah, yeah, yeah, yeah\n\nI got you, moonlight, you're my starlight\nI need you all night, come on, dance with me\nI'm levitating` },
-  { id:5, title:"Stay", artist:"Kid LAROI & Justin Bieber", album:"F*CK LOVE 3", duration:"2:21", cover:"https://picsum.photos/seed/song6/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3", lyrics:`I do the same thing I told you that I never would\nI told you I'd change, even when I knew I never could\nI know that I can't find nobody else as good as you\nI need you to stay, need you to stay, hey\n\nI get drunk, wake up, I'm wasted still\nI realize the time that I wasted here\nI feel like you can't feel the way I feel\nOh, you're making it hard for me\n\nI look at her, she looks at me\nThat's how it used to be\nAll I wanted was to stay\nI wasn't ready for that day\n\nStay, I want you to stay\nStay, I want you to stay` },
-  { id:6, title:"Peaches", artist:"Justin Bieber", album:"Justice", duration:"3:18", cover:"https://picsum.photos/seed/song7/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3", lyrics:`I got my peaches out in Georgia, oh, yeah, shit\nI get my weed from California, that's that shit\nI took my chick up to the north, up north, yeah\nI took my time with her, I had to show her who I was\n\nLoving on your lips is all I wanna do\nLoving on your lips is all I know how to do\nAnd now I'm laying right beside you\nI need you near me\nI need your kisses, girl\n\nI got my peaches out in Georgia\nI get my weed from California\nI took my chick up to the north\nLoving on your lips is all I wanna do` },
-  { id:7, title:"Good 4 U", artist:"Olivia Rodrigo", album:"SOUR", duration:"2:58", cover:"https://picsum.photos/seed/song8/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3", lyrics:`Well, good for you, I guess you moved on really easily\nYou found a new girl and it only took a couple weeks\nRemember when you said that you wanted to give me the world?\nAnd good for you, I guess that you've been working on yourself\nI guess that therapist really helped\nRemember when you said that you wanted to give me the world?\n\nAnd good for you\nYou look happy and healthy, not me\nIf you ever cared to ask\nGood for you, you're doing great out there without me, baby\nGod, I wish that I could do that\n\nI've lost my mind, I've spent the night\nCrying on the floor of my bathroom\nBut you're so unaffected, I really don't get it\nBut I guess, good for you` },
-  { id:8, title:"Bad Guy", artist:"Billie Eilish", album:"When We All Fall Asleep", duration:"3:14", cover:"https://picsum.photos/seed/song9/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3", lyrics:`White shirt now red, my bloody nose\nSleeping, you're on your tippy toes\nCreeping around like no one knows\nThink you're so criminal\n\nBruises on both my knees for you\nDon't say thank you or please\nI do what I want when I'm wanting to\nMy soul? So cynical\n\nSo you're a tough guy\nLike it really rough guy\nJust can't get enough guy\nChest always so puffed guy\n\nI'm that bad type\nMake your mama sad type\nMight seduce your dad type\nI'm the bad guy, duh` },
-  { id:9, title:"Watermelon Sugar", artist:"Harry Styles", album:"Fine Line", duration:"2:54", cover:"https://picsum.photos/seed/song10/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3", lyrics:`Tastes like strawberries on a summer evening\nAnd it sounds just like a song\nI want more berries and that summer feeling\nIt's so wonderful and warm\n\nBreathe me in, breathe me out\nI don't know if I could ever go without\nI'm just thinking about it, I'm thinking about it\n\nWatermelon sugar high\nWatermelon sugar high\nWatermelon sugar high\nWatermelon sugar high\n\nI just wanna taste it\nI just wanna taste it\nWatermelon sugar high` },
-  { id:10, title:"Tujhe Dekha Toh Yeh Jaana Sanam", artist:"Kumar Sanu & Lata Mangeshkar", album:"Dilwale Dulhania Le Jayenge (1995)", duration:"5:02", cover:"https://picsum.photos/seed/ddlj/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3", lyrics:`Tujhe dekha toh yeh jaana sanam\nPyaar hota hai deewana sanam\nAb yahan se kahan jaayein hum\nTeri baahon mein mar jaayein hum\n\nAankhen meri sapne tere\nDil mera, yaadein teri\nO, mera hai kya sab kuch tera\nJaan teri, saansein teri\n\nMeri aankhon mein aansu tere aa gaye\nMuskuraane lage sab zamaane ke gham\nTujhe dekha toh yeh jaana sanam\nPyaar hota hai deewana sanam` },
-  { id:11, title:"Dheere Dheere Se Meri Zindagi", artist:"Kumar Sanu & Anuradha Paudwal", album:"Aashiqui (1990)", duration:"5:30", cover:"https://picsum.photos/seed/aashiqui/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3", lyrics:`Dheere dheere se meri zindagi mein aana\nDheere dheere se dil ko churana\nTum se pyaar hume hai kitna jaane jaana\nKhud kabhi paas baithke dekhna\n\nJab se dekha hai tumko humdum\nEk pal bhi chain na aaya hume\nHar taraf dekhein bas tera chehra\nDil pe aisa nasha chha gaya` },
-  { id:12, title:"Pehla Nasha", artist:"Udit Narayan & Sadhana Sargam", album:"Jo Jeeta Wohi Sikandar (1992)", duration:"4:51", cover:"https://picsum.photos/seed/pehlanasha/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-13.mp3", lyrics:`Chaahe tum kuch na kaho maine sun liya\nKi saathi pyaar ka mujhe chun liya\nChun liya, maine sun liya\n\nPehla nasha, pehla khumaar\nNaya pyaar hai, naya intezaar\nKar loon main kya apna haal\nAye dil-e-bekaraar, mere dil-e-bekaraar\nTu hi bata\n\nUdta hi phiroon in hawaaon mein kahin\nYa main jhool jaaoon in ghataaon mein kahin` },
-  { id:13, title:"Tip Tip Barsa Paani", artist:"Udit Narayan & Alka Yagnik", album:"Mohra (1994)", duration:"5:58", cover:"https://picsum.photos/seed/tiptip/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-14.mp3", lyrics:`Tip-tip barsa paani, paani ne aag lagayi\nAag lagi dil mein toh dil ko teri yaad aayi\nTeri yaad aayi toh jal utha mera bheega badan\nAb tum hi batao sajan hum kya karein\n\nDuur badi kulhad se chhalak gayi pyaali\nKaale kaale badalon ne kar diya kamaal\nTip tip barsa paani, paani ne aag lagayi` },
-  { id:14, title:"Chura Ke Dil Mera", artist:"Kumar Sanu & Alka Yagnik", album:"Main Khiladi Tu Anari (1994)", duration:"4:38", cover:"https://picsum.photos/seed/churake/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-15.mp3", lyrics:`Chura ke dil mera goriya chali\nUda ke nindiyaan kahan tu chali\nPaagal hua deewana hua\nAashiqui mein teri yeh aalam hua\n\nO, chura ke dil tera chali main chali\nMujhe kya pata kahan main chali\nManzil meri bas tu hi tu\nTere bina ab jeena nahi` },
-  { id:15, title:"Mera Dil Bhi Kitna Pagal Hai", artist:"Kumar Sanu & Alka Yagnik", album:"Saajan (1991)", duration:"5:25", cover:"https://picsum.photos/seed/saajan/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-16.mp3", lyrics:`Mera dil bhi kitna paagal hai\nYeh pyaar toh tum se karta hai\nPar saamne jab tum aate ho\nKuch bhi kehne se darta hai\n\nO mere saajan, o mere saajan\nSaajan saajan, mere saajan\nKitni dafaa aayi yeh baat zubaan tak\nKeh na saka tujhko main haal-e-dil apna` },
-  { id:16, title:"Kuch Kuch Hota Hai", artist:"Udit Narayan & Alka Yagnik", album:"Kuch Kuch Hota Hai (1998)", duration:"4:56", cover:"https://picsum.photos/seed/kkhh/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3", lyrics:`Tum paas aaye, yoon muskuraaye\nTumne na jaane kya sapne dikhaaye\nAb toh mera dil, jaage na sota hai\nKya karoon haaye, kuch kuch hota hai\n\nNa jaane kaisa ehsaas hai\nBujhti nahi hai, kya pyaas hai\nKya nasha is pyaar ka\nMujhpe sanam chhaane laga` },
-  { id:17, title:"Dil To Pagal Hai", artist:"Lata Mangeshkar & Udit Narayan", album:"Dil To Pagal Hai (1997)", duration:"5:38", cover:"https://picsum.photos/seed/dtph/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3", lyrics:`Dil to pagal hai, dil deewana hai\nPehli pehli baar milata hai yehi\nSeene mein aag lagata hai\nDheere dheere pyaar sikhata hai yehi\n\nSaari saari raat jagaata hai yehi\nAnjaani si pyaas jagata hai yehi\nDil to pagal hai, dil deewana hai` },
-  { id:18, title:"Bahon Ke Darmiyan", artist:"Hariharan & Alka Yagnik", album:"Khamoshi: The Musical (1996)", duration:"6:49", cover:"https://picsum.photos/seed/khamoshi/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3", lyrics:`Baahon ke darmiyaan do pyaar mil rahe hain\nJaane kya bole mann dole sunke jhum raha hai\nKhamoshi bhi gunj rahi hai, pyaar ka saaz baje\nAasmaan jhook raha hai zameen par aaj\n\nKhulte band hote labon ki yeh daastaan\nKeh rahi hai humse ki ab dooriyan mitaa` },
-  { id:19, title:"Chand Chhupa Badal Mein", artist:"Udit Narayan & Alka Yagnik", album:"Hum Dil De Chuke Sanam (1999)", duration:"5:46", cover:"https://picsum.photos/seed/hddcs/300/300", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3", lyrics:`Chaand chhupa baadal mein, sharma ke meri jaana\nSeene se lag ja tu, balkhake meri jaana\nGumsum sa hai, gupchup sa hai, madhosh hai khamosh hai\nYeh samaa, haan yeh samaa kuch aur hai\n\nNazrein chura ke tu parde mein na baith\nAa ja sanam meri baahon mein lipat` },
+  { id:0, youtubeId:"ZtYtFxQvI20", title:"Kesariya", artist:"Arijit Singh & Pritam", album:"Brahmāstra (2022)", duration:"4:24", cover:"https://i.ytimg.com/vi/ZtYtFxQvI20/hqdefault.jpg", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3", lyrics:`Mujhko itna bataye koi\nKaise tujhse dil na lagaye koi\nRabba ne tujhko banane mein\nKardi hai husn ki khaali tijoriyan\n\nKaajal ki siyaahi se likhi\nHai tune jaane kitno ki love storiyan\n\nKesariya tera ishq hai piya\nRang jaaun jo main haath lagaun\nDin beete saara teri fikr mein\nRain saari teri khair manaun` },
+  { id:1, youtubeId:"YALvuUpY_b0", title:"Apna Bana Le", artist:"Arijit Singh & Sachin-Jigar", album:"Bhediya (2022)", duration:"4:22", cover:"https://i.ytimg.com/vi/YALvuUpY_b0/hqdefault.jpg", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3", lyrics:`Tu mera koi na hoke bhi kuch laage\nTu mera koi na hoke bhi kuch laage\n\nKiya re jo bhi tune kaise kiya re\nJiya ko mere baandh aise liya re\nSamajh ke bhi na samajh main sakoon\n\nSabero ka mere tu sooraj laage\nTu mera koi na hoke bhi kuch laage\nApna bana le piya, apna bana le piya` },
+  { id:2, youtubeId:"284Ov7ysmfA", title:"Channa Mereya", artist:"Arijit Singh & Pritam", album:"Ae Dil Hai Mushkil (2016)", duration:"3:03", cover:"https://i.ytimg.com/vi/284Ov7ysmfA/hqdefault.jpg", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3", lyrics:`Accha chalta hoon, duaon mein yaad rakhna\nMere zikr ka zubaan pe swaad rakhna\nDil ke sandookon mein\nAcche kaam rakhna\nChitthi taaron mein bhi mera tu salaam rakhna\n\nAndhera tera maine le liya\nMera ujla sitaara tere naam kiya\nChanna mereya mereya, channa mereya mereya\nChanna mereya mereya beliya, o piya` },
+  { id:3, youtubeId:"fyJvsb2cQy8", title:"Kal Ho Naa Ho", artist:"Sonu Nigam", album:"Kal Ho Naa Ho (2003)", duration:"5:21", cover:"https://i.ytimg.com/vi/fyJvsb2cQy8/hqdefault.jpg", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3", lyrics:`Har ghadi badal rahi hai roop zindagi\nChhaaon hai kabhi, kabhi hai dhoop zindagi\nHar pal yahan jee bhar jiyo\nJo hai samaa, kal ho naa ho\n\nChaahe jo tumhe poore dil se\nMilta hai woh mushkil se\nAisa jo koi kahin hai\nBas wohi sabse haseen hai\nUs haath ko tum thaam lo\nWoh meherbaan, kal ho naa ho` },
+  { id:4, youtubeId:"IpDKk6XqxZo", title:"Tujh Mein Rab Dikhta Hai", artist:"Roopkumar Rathod", album:"Rab Ne Bana Di Jodi (2008)", duration:"4:42", cover:"https://i.ytimg.com/vi/IpDKk6XqxZo/hqdefault.jpg", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3", lyrics:`Tu hi toh jannat meri, tu hi mera junoon\nTu hi toh mannat meri, tu hi rooh ka sukoon\nTu hi ankhiyon ki thandak, tu hi dil ki hai dastak\nAur kuch na jaanoon main, bas itna hi jaanoon\n\nTujh mein rab dikhta hai, yaara main kya karoon\nSajde sar jhukta hai, yaara main kya karoon` },
+  { id:5, youtubeId:"JigspDUOeJQ", title:"Zara Sa", artist:"KK & Pritam", album:"Jannat (2008)", duration:"5:04", cover:"https://i.ytimg.com/vi/JigspDUOeJQ/hqdefault.jpg", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3", lyrics:`Zara sa dil mein de jagah tu\nZara sa apna le bana\nZara sa khwabon mein saja tu\nZara sa yaadon mein basa\n\nMain chaahoon tujhko meri jaan bepanah\nFida hoon tujhpe meri jaan bepanah` },
+  { id:6, youtubeId:"ru_5PA8cwkE", title:"Mitwa", artist:"Shafqat Amanat Ali & Shankar Mahadevan", album:"Kabhi Alvida Naa Kehna (2006)", duration:"6:01", cover:"https://i.ytimg.com/vi/ru_5PA8cwkE/hqdefault.jpg", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3", lyrics:`Mere mann yeh bata de tu\nKis or chala hai tu\nKya paya nahi tune\nKya dhoondh raha hai tu\n\nJo hai ankahee, jo hai ansuni\nWoh baat kya hai bata\nMitwa, kahe dhadkanein tujhse kya\nMitwa, yeh khudse toh na tu chhupa` },
+  { id:7, youtubeId:"qtz5mpvgAM0", title:"Mere Haath Mein", artist:"Sonu Nigam & Sunidhi Chauhan", album:"Fanaa (2006)", duration:"4:43", cover:"https://i.ytimg.com/vi/qtz5mpvgAM0/hqdefault.jpg", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3", lyrics:`Mere haath mein tera haath ho\nSaari jannatein mere saath ho\nTu jo paas ho, phir kya yeh jahaan\nTere pyaar mein ho jaaun fanaa\n\nTere dil mein meri saanson ko panaah mil jaaye\nTere ishq mein meri jaan fanaa ho jaaye` },
+  { id:8, youtubeId:"L0zKs8i7Nc8", title:"Suraj Hua Maddham", artist:"Sonu Nigam & Alka Yagnik", album:"Kabhi Khushi Kabhie Gham (2001)", duration:"7:57", cover:"https://i.ytimg.com/vi/L0zKs8i7Nc8/hqdefault.jpg", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3", lyrics:`Suraj hua maddham, chaand jalne laga\nAasmaan yeh haaye kyun pighalne laga\nMain thehra raha, zameen chalne lagi\nDhadka yeh dil, saans thamne lagi\n\nHaan, yeh kya hua, kya yeh mera pehla pehla pyaar hai\nSajna, kya yeh mera pehla pehla pyaar hai` },
+  { id:9, youtubeId:"jo6iAkSoraY", title:"Tere Liye", artist:"Lata Mangeshkar & Roopkumar Rathod", album:"Veer-Zaara (2004)", duration:"5:33", cover:"https://i.ytimg.com/vi/jo6iAkSoraY/hqdefault.jpg", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3", lyrics:`Tere liye hum hain jiye\nHonthon ko siye\nDil mein magar jalte rahe\nChaahat ke diye\n\nTere liye, tere liye\nTere liye, tere liye\nZindagi leke aayi hai beete din ki kitaab\nGhere hain ab humein yaadein behisaab` },
+  { id:10, youtubeId:"cNV5hLSa9H8", title:"Tujhe Dekha Toh Yeh Jaana Sanam", artist:"Kumar Sanu & Lata Mangeshkar", album:"Dilwale Dulhania Le Jayenge (1995)", duration:"5:14", cover:"https://i.ytimg.com/vi/cNV5hLSa9H8/hqdefault.jpg", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3", lyrics:`Tujhe dekha toh yeh jaana sanam\nPyaar hota hai deewana sanam\nAb yahan se kahan jaayein hum\nTeri baahon mein mar jaayein hum\n\nAankhen meri sapne tere\nDil mera, yaadein teri\nO, mera hai kya sab kuch tera\nJaan teri, saansein teri\n\nMeri aankhon mein aansu tere aa gaye\nMuskuraane lage sab zamaane ke gham\nTujhe dekha toh yeh jaana sanam\nPyaar hota hai deewana sanam` },
+  { id:11, youtubeId:"1R8MGdgZDns", title:"Pehla Nasha", artist:"Udit Narayan & Sadhana Sargam", album:"Jo Jeeta Wohi Sikandar (1992)", duration:"4:52", cover:"https://i.ytimg.com/vi/1R8MGdgZDns/hqdefault.jpg", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-13.mp3", lyrics:`Chaahe tum kuch na kaho maine sun liya\nKi saathi pyaar ka mujhe chun liya\nChun liya, maine sun liya\n\nPehla nasha, pehla khumaar\nNaya pyaar hai, naya intezaar\nKar loon main kya apna haal\nAye dil-e-bekaraar, mere dil-e-bekaraar\nTu hi bata\n\nUdta hi phiroon in hawaaon mein kahin\nYa main jhool jaaoon in ghataaon mein kahin` },
+  { id:12, youtubeId:"9u-r5W4WVO4", title:"Tip Tip Barsa Paani", artist:"Udit Narayan & Alka Yagnik", album:"Mohra (1994)", duration:"5:39", cover:"https://i.ytimg.com/vi/9u-r5W4WVO4/hqdefault.jpg", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-14.mp3", lyrics:`Tip-tip barsa paani, paani ne aag lagayi\nAag lagi dil mein toh dil ko teri yaad aayi\nTeri yaad aayi toh jal utha mera bheega badan\nAb tum hi batao sajan hum kya karein\n\nDuur badi kulhad se chhalak gayi pyaali\nKaale kaale badalon ne kar diya kamaal\nTip tip barsa paani, paani ne aag lagayi` },
+  { id:13, youtubeId:"QPXRP61ZgxA", title:"Dil To Pagal Hai", artist:"Lata Mangeshkar & Udit Narayan", album:"Dil To Pagal Hai (1997)", duration:"5:55", cover:"https://i.ytimg.com/vi/QPXRP61ZgxA/hqdefault.jpg", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3", lyrics:`Dil to pagal hai, dil deewana hai\nPehli pehli baar milata hai yehi\nSeene mein aag lagata hai\nDheere dheere pyaar sikhata hai yehi\n\nSaari saari raat jagaata hai yehi\nAnjaani si pyaas jagata hai yehi\nDil to pagal hai, dil deewana hai` },
+  { id:14, youtubeId:"zWPsjhBaRb0", title:"Humko Humise Chura Lo", artist:"Lata Mangeshkar & Udit Narayan", album:"Mohabbatein (2000)", duration:"7:07", cover:"https://i.ytimg.com/vi/zWPsjhBaRb0/hqdefault.jpg", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3", lyrics:`Humko humise chura lo\nDil mein kahin tum chhupa lo\nHum akele kho na jaayein\nDoor tumse ho na jaayein\nPaas aao gale se laga lo` },
+  { id:15, youtubeId:"d-0t_MOu-WM", title:"Ek Ladki Ko Dekha Toh Aisa Laga", artist:"Kumar Sanu", album:"1942: A Love Story (1994)", duration:"4:33", cover:"https://i.ytimg.com/vi/d-0t_MOu-WM/hqdefault.jpg", src:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3", lyrics:`Ek ladki ko dekha toh aisa laga\nJaise khilta gulaab, jaise shayar ka khwaab\nJaise ujali kiran, jaise ban mein hiran\nJaise chaandni raat, jaise narmi ki baat\nJaise mandir mein ho ek jalta diya` }
 ];
 
 /* ===== STATE ===== */
@@ -36,6 +32,12 @@ let sleepEndTime = null;
 let sleepInterval = null;
 let ctxTargetIndex = -1;
 let isDark = true;
+let activeEngine = "audio"; // "audio" | "youtube"
+let ytPlayer = null;
+let ytReady = false;
+let ytProgressTimer = null;
+let pendingYtVideoId = null;
+const YT_KEY_STORAGE = "spotify_clone_yt_api_key";
 
 /* ===== DOM ===== */
 const audio = document.getElementById("audioPlayer");
@@ -57,6 +59,24 @@ const visualizerCanvas = document.getElementById("visualizer");
 const ctx2d = visualizerCanvas.getContext("2d");
 
 /* ===========================
+   MOBILE / TABLET SIDEBAR
+=========================== */
+function toggleSidebar() {
+  const sidebar = document.getElementById("sidebar");
+  const backdrop = document.getElementById("sidebarBackdrop");
+  if (!sidebar || !backdrop) return;
+  const isOpen = sidebar.classList.toggle("open");
+  backdrop.classList.toggle("show", isOpen);
+}
+
+function closeSidebar() {
+  const sidebar = document.getElementById("sidebar");
+  const backdrop = document.getElementById("sidebarBackdrop");
+  if (sidebar) sidebar.classList.remove("open");
+  if (backdrop) backdrop.classList.remove("show");
+}
+
+/* ===========================
    VIEW SWITCHING
 =========================== */
 function showView(viewName, navEl) {
@@ -64,8 +84,12 @@ function showView(viewName, navEl) {
   const view = document.getElementById(viewName + "View");
   if (view) view.classList.add("active");
 
-  document.querySelectorAll(".nav-item").forEach(n => n.classList.remove("active"));
-  if (navEl) navEl.classList.add("active");
+  document.querySelectorAll(".nav-item, .mobile-nav-item").forEach(n => {
+    n.classList.toggle("active", n.dataset.nav === viewName || n === navEl);
+  });
+
+  // Close mobile/tablet drawer on navigation
+  closeSidebar();
 
   // Scroll to top
   document.querySelector(".main-content").scrollTop = 0;
@@ -86,7 +110,7 @@ function renderRetroCards() {
   const grid = document.getElementById("retroCards");
   if (!grid) return;
   grid.innerHTML = "";
-  const retroSongs = songs.filter(s => s.id >= 10);
+  const retroSongs = songs.filter(s => s.id >= 10 && s.id < 16);
   retroSongs.forEach((song) => {
     const globalIdx = songs.findIndex(x => x.id === song.id);
     const card = document.createElement("div");
@@ -158,7 +182,7 @@ function renderSongTable(tbodyId, songList, indexMap) {
 }
 
 function renderAll() {
-  renderSongTable("homeSongList", songs, null);
+  renderSongTable("homeSongList", songs.slice(0, 16), null);
   renderLibrary();
   renderLiked();
   renderQueue();
@@ -245,11 +269,402 @@ function removeFromQueue(qi) {
 }
 
 /* ===========================
+   YOUTUBE FULL-SONG PLAYER & API
+=========================== */
+function getYtApiKey() {
+  try {
+    return (localStorage.getItem(YT_KEY_STORAGE) || "").trim();
+  } catch (_) {
+    return "";
+  }
+}
+
+function updateYtModalUI() {
+  const key = getYtApiKey();
+  const badge = document.getElementById("ytKeyBadge");
+  const statusEl = document.getElementById("ytKeyStatus");
+  const clearBtn = document.getElementById("clearYtKeyBtn");
+  const input = document.getElementById("ytApiKeyInput");
+  if (badge) badge.style.display = key ? "inline" : "none";
+  if (input && key) input.value = key;
+  if (statusEl) {
+    statusEl.style.display = key ? "block" : "none";
+    statusEl.textContent = key ? "✅ YouTube API Key active — Full songs enabled!" : "";
+  }
+  if (clearBtn) clearBtn.style.display = key ? "flex" : "none";
+}
+
+function openYtModal() {
+  updateYtModalUI();
+  document.getElementById("ytKeyModal").classList.add("show");
+}
+
+function closeYtModal() {
+  document.getElementById("ytKeyModal").classList.remove("show");
+}
+
+function saveYtApiKey() {
+  const val = (document.getElementById("ytApiKeyInput").value || "").trim();
+  if (!val) {
+    showToast("Valid YouTube API key paste karein!", "error");
+    return;
+  }
+  try { localStorage.setItem(YT_KEY_STORAGE, val); } catch (_) {}
+  updateYtModalUI();
+  closeYtModal();
+  showToast("✅ YouTube API Key saved! Ab full songs chalenge.", "success");
+}
+
+function clearYtApiKey() {
+  try { localStorage.removeItem(YT_KEY_STORAGE); } catch (_) {}
+  document.getElementById("ytApiKeyInput").value = "";
+  updateYtModalUI();
+  showToast("YouTube API key removed.", "info");
+}
+
+function initYouTubeAPI() {
+  window.onYouTubeIframeAPIReady = () => {
+    ytPlayer = new YT.Player("ytPlayer", {
+      height: "135",
+      width: "240",
+      playerVars: {
+        autoplay: 0,
+        controls: 0,
+        disablekb: 1,
+        fs: 0,
+        rel: 0,
+        playsinline: 1
+      },
+      events: {
+        onReady: () => {
+          ytReady = true;
+          ytPlayer.setVolume(parseInt(volumeBar.value, 10) || 70);
+          if (isMuted) ytPlayer.mute();
+          if (pendingYtVideoId && activeEngine === "youtube") {
+            const vid = pendingYtVideoId;
+            pendingYtVideoId = null;
+            ytPlayer.loadVideoById(vid);
+          }
+        },
+        onStateChange: (e) => {
+          if (activeEngine !== "youtube") return;
+          if (e.data === YT.PlayerState.PLAYING) {
+            isPlaying = true;
+            updatePlayIcon();
+            const dur = ytPlayer.getDuration();
+            if (dur > 0 && songs[currentIndex]) {
+              songs[currentIndex].duration = formatTime(dur);
+              totalTimeEl.textContent = formatTime(dur);
+            }
+            startYtProgressLoop();
+          } else if (e.data === YT.PlayerState.PAUSED) {
+            stopYtProgressLoop();
+          } else if (e.data === YT.PlayerState.ENDED) {
+            stopYtProgressLoop();
+            if (isRepeat) {
+              ytPlayer.seekTo(0, true);
+              ytPlayer.playVideo();
+            } else {
+              nextSong();
+            }
+          }
+        },
+        onError: async () => {
+          if (activeEngine !== "youtube") return;
+          stopYtProgressLoop();
+          const failedSong = songs[currentIndex];
+          const errIndex = currentIndex;
+          if (failedSong && failedSong.altYoutubeIds && failedSong.altYoutubeIds.length > 0) {
+            const nextVid = failedSong.altYoutubeIds.shift();
+            failedSong.youtubeId = nextVid;
+            if (ytReady && ytPlayer && typeof ytPlayer.loadVideoById === "function") {
+              ytPlayer.loadVideoById(nextVid);
+            }
+            return;
+          }
+          if (failedSong && !failedSong._triedLyricSearch) {
+            failedSong._triedLyricSearch = true;
+            try {
+              const { items: backups } = await fetchPipedSongs(`${failedSong.title} lyrics`, 5);
+              if (currentIndex !== errIndex) return;
+              const altIds = backups.map(b => b.videoId).filter(id => id && id !== failedSong.youtubeId);
+              if (altIds.length > 0) {
+                failedSong.youtubeId = altIds.shift();
+                failedSong.altYoutubeIds = altIds;
+                if (ytReady && ytPlayer && typeof ytPlayer.loadVideoById === "function") {
+                  ytPlayer.loadVideoById(failedSong.youtubeId);
+                }
+                return;
+              }
+            } catch (_) {}
+          }
+          if (failedSong) {
+            failedSong._ytBlocked = true;
+            delete failedSong.youtubeId;
+          }
+          showToast("YouTube embed restricted — switching to preview", "info");
+          playSong(errIndex, true);
+        }
+      }
+    });
+  };
+
+  if (!document.querySelector('script[src*="youtube.com/iframe_api"]')) {
+    const tag = document.createElement("script");
+    tag.src = "https://www.youtube.com/iframe_api";
+    tag.async = true;
+    document.head.appendChild(tag);
+  }
+}
+
+function startYtProgressLoop() {
+  stopYtProgressLoop();
+  ytProgressTimer = setInterval(() => {
+    if (activeEngine !== "youtube" || !ytReady || typeof ytPlayer.getCurrentTime !== "function") return;
+    const dur = ytPlayer.getDuration();
+    const cur = ytPlayer.getCurrentTime();
+    if (!dur) return;
+    progressFill.style.width = Math.min(100, (cur / dur) * 100) + "%";
+    currentTimeEl.textContent = formatTime(cur);
+    totalTimeEl.textContent = formatTime(dur);
+    updateLyricsHighlight();
+  }, 400);
+}
+
+function stopYtProgressLoop() {
+  if (ytProgressTimer) {
+    clearInterval(ytProgressTimer);
+    ytProgressTimer = null;
+  }
+}
+
+function stopAllPlayback() {
+  stopYtProgressLoop();
+  pendingYtVideoId = null;
+  audio.pause();
+  if (ytReady && ytPlayer && typeof ytPlayer.pauseVideo === "function") {
+    try { ytPlayer.pauseVideo(); } catch (_) {}
+  }
+}
+
+function getActiveCurrentTime() {
+  if (activeEngine === "youtube" && ytReady && typeof ytPlayer.getCurrentTime === "function") {
+    return ytPlayer.getCurrentTime() || 0;
+  }
+  return audio.currentTime || 0;
+}
+
+function getActiveDuration() {
+  if (activeEngine === "youtube" && ytReady && typeof ytPlayer.getDuration === "function") {
+    return ytPlayer.getDuration() || 0;
+  }
+  return audio.duration || 0;
+}
+
+function extractYoutubeId(text) {
+  if (!text) return null;
+  const trimmed = text.trim();
+  if (/^[a-zA-Z0-9_-]{11}$/.test(trimmed)) return trimmed;
+  const match = trimmed.match(/(?:youtube\.com\/(?:watch\?.*v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
+  return match ? match[1] : null;
+}
+
+function decodeHtmlEntities(str) {
+  const txt = document.createElement("textarea");
+  txt.innerHTML = str || "";
+  return txt.value;
+}
+
+let searchState = { query: "", merged: [], seenKeys: new Set(), nextPageToken: null, usedMode: "yt" };
+
+async function fetchYoutubeSongs(query, limit = 25, pageToken = "") {
+  const key = getYtApiKey();
+  if (!key) return { items: [], nextPageToken: null };
+  let url = `https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&videoEmbeddable=true&videoCategoryId=10&maxResults=${limit}&q=${encodeURIComponent(query)}&key=${encodeURIComponent(key)}`;
+  if (pageToken) url += `&pageToken=${encodeURIComponent(pageToken)}`;
+  const res = await fetch(url);
+  if (!res.ok) throw new Error("YouTube API error " + res.status);
+  const data = await res.json();
+  return {
+    items: (data.items || []).filter(item => item.id && item.id.videoId),
+    nextPageToken: data.nextPageToken || null
+  };
+}
+
+async function fetchPipedSongs(query, limit = 25, nextpage = "") {
+  const url = nextpage
+    ? `https://api.piped.private.coffee/nextpage/search?nextpage=${encodeURIComponent(nextpage)}&q=${encodeURIComponent(query)}&filter=videos`
+    : `https://api.piped.private.coffee/search?q=${encodeURIComponent(query)}&filter=videos`;
+  const res = await fetch(url, { signal: AbortSignal.timeout(8000) });
+  if (!res.ok) throw new Error("Piped search error " + res.status);
+  const data = await res.json();
+  const items = (data.items || [])
+    .filter(item => item.url && item.url.includes("/watch?v=") && item.duration >= 60 && item.duration <= 1800)
+    .slice(0, limit)
+    .map(item => ({
+      videoId: item.url.split("v=")[1].slice(0, 11),
+      title: item.title || "Hindi Song",
+      artist: item.uploaderName || "YouTube Music",
+      duration: formatTime(item.duration)
+    }));
+  return { items, nextpage: data.nextpage || null };
+}
+
+function registerYoutubeTrack(videoId, title, artist, cover, duration = "Full", altYoutubeIds = []) {
+  const existingIdx = songs.findIndex(s => s.youtubeId === videoId);
+  if (existingIdx !== -1) return existingIdx;
+
+  const newSong = {
+    id: nextDynamicId++,
+    youtubeId: videoId,
+    altYoutubeIds: [...altYoutubeIds],
+    title: decodeHtmlEntities(title) || "YouTube Track",
+    artist: decodeHtmlEntities(artist) || "YouTube Music",
+    album: "Full Hindi Song",
+    duration: duration || "Full",
+    cover: cover || `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`,
+    src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+    lyrics: `${decodeHtmlEntities(title) || "YouTube Track"} — ${decodeHtmlEntities(artist) || "YouTube Music"}\n\n🎵 Full song streaming via YouTube Player.`
+  };
+  songs.push(newSong);
+  return songs.length - 1;
+}
+
+/* ===========================
+   ITUNES SEARCH API (JSONP)
+=========================== */
+let nextDynamicId = 1000;
+let searchDebounceTimer = null;
+let activeSearchToken = 0;
+
+function fetchItunesSongs(term, limit = 15) {
+  return new Promise((resolve, reject) => {
+    const cbName = "itunesCb_" + Date.now() + "_" + Math.floor(Math.random() * 100000);
+    const script = document.createElement("script");
+    const timer = setTimeout(() => {
+      cleanup();
+      reject(new Error("iTunes request timeout"));
+    }, 8000);
+
+    function cleanup() {
+      clearTimeout(timer);
+      delete window[cbName];
+      if (script.parentNode) script.parentNode.removeChild(script);
+    }
+
+    window[cbName] = (data) => {
+      cleanup();
+      const tracks = (data && data.results ? data.results : []).filter(t => t.previewUrl);
+      resolve(tracks);
+    };
+
+    script.onerror = () => {
+      cleanup();
+      reject(new Error("iTunes request failed"));
+    };
+
+    script.src = `https://itunes.apple.com/search?term=${encodeURIComponent(term)}&media=music&entity=song&country=IN&limit=${limit}&callback=${cbName}`;
+    document.body.appendChild(script);
+  });
+}
+
+function registerApiTrack(track) {
+  const existingIdx = songs.findIndex(
+    s => s.trackId === track.trackId || (s.title === track.trackName && s.artist === track.artistName)
+  );
+  if (existingIdx !== -1) {
+    if (!songs[existingIdx].src.includes("itunes.apple.com") && track.previewUrl) {
+      songs[existingIdx].src = track.previewUrl;
+      songs[existingIdx]._resolved = true;
+    }
+    return existingIdx;
+  }
+
+  const newSong = {
+    id: nextDynamicId++,
+    trackId: track.trackId,
+    title: track.trackName,
+    artist: track.artistName,
+    album: track.collectionName || "Single",
+    duration: "0:30",
+    cover: (track.artworkUrl100 || "https://picsum.photos/seed/music/300/300").replace("100x100bb", "300x300bb"),
+    src: track.previewUrl,
+    _resolved: true,
+    lyrics: `${track.trackName} — ${track.artistName}\n\n🎵 Playing official 30-second preview via iTunes Search API.`
+  };
+  songs.push(newSong);
+  return songs.length - 1;
+}
+
+/* ===========================
    PLAY SONG
 =========================== */
-function playSong(index) {
+async function playSong(index, skipYt = false) {
   currentIndex = index;
   const song = songs[index];
+  if (!song) return;
+
+  stopAllPlayback();
+  hasStartedPlayback = true;
+  progressFill.style.width = "0%";
+  currentTimeEl.textContent = "0:00";
+  totalTimeEl.textContent = song.duration || "0:00";
+
+  // If YouTube API key is set and song has no youtubeId yet, try finding a full embeddable video
+  if (!skipYt && !song._ytBlocked && !song.youtubeId && !song._ytChecked && getYtApiKey()) {
+    song._ytChecked = true;
+    try {
+      const { items: ytItems } = await fetchYoutubeSongs(`${song.title} ${song.artist} audio`, 1);
+      if (ytItems.length > 0) {
+        song.youtubeId = ytItems[0].id.videoId;
+        if (ytItems[0].snippet && ytItems[0].snippet.thumbnails && ytItems[0].snippet.thumbnails.high) {
+          song.cover = ytItems[0].snippet.thumbnails.high.url;
+        }
+      }
+    } catch (_) {}
+  }
+
+  if (currentIndex !== index) return;
+
+  // Use YouTube Player when youtubeId is available
+  if (!skipYt && !song._ytBlocked && song.youtubeId) {
+    activeEngine = "youtube";
+    isPlaying = true;
+    updatePlayerUI(song);
+    updatePlayIcon();
+    renderAll();
+    updateLyrics();
+    if (ytReady && ytPlayer && typeof ytPlayer.loadVideoById === "function") {
+      ytPlayer.loadVideoById(song.youtubeId);
+    } else {
+      pendingYtVideoId = song.youtubeId;
+    }
+    showToast(`🎵 Full Song (YouTube): ${song.title}`, "success");
+    return;
+  }
+
+  // Otherwise use <audio> (iTunes 30s preview or MP3 src)
+  activeEngine = "audio";
+  if (!song._resolved && song.src.includes("soundhelix.com")) {
+    song._resolved = true;
+    try {
+      let results = await fetchItunesSongs(`${song.title} ${song.artist}`, 3);
+      if (results.length === 0) {
+        results = await fetchItunesSongs(song.title, 3);
+      }
+      if (results.length > 0 && results[0].previewUrl) {
+        song.src = results[0].previewUrl;
+        if (results[0].artworkUrl100) {
+          song.cover = results[0].artworkUrl100.replace("100x100bb", "300x300bb");
+        }
+      }
+    } catch (_) {
+      // Fallback gracefully to existing src if offline/blocked
+    }
+  }
+
+  if (currentIndex !== index) return;
+
   audio.src = song.src;
   audio.play().catch(() => {});
   isPlaying = true;
@@ -273,7 +688,23 @@ function updatePlayerUI(song) {
 /* ===========================
    PLAY / PAUSE
 =========================== */
+let hasStartedPlayback = false;
+
 function togglePlay() {
+  if (!hasStartedPlayback) { playSong(currentIndex); return; }
+  if (activeEngine === "youtube" && ytReady && ytPlayer) {
+    if (isPlaying) {
+      ytPlayer.pauseVideo();
+      stopYtProgressLoop();
+    } else {
+      ytPlayer.playVideo();
+      startYtProgressLoop();
+    }
+    isPlaying = !isPlaying;
+    updatePlayIcon();
+    renderAll();
+    return;
+  }
   if (!audio.src || audio.src === window.location.href) { playSong(0); return; }
   if (isPlaying) { audio.pause(); } else { audio.play().catch(() => {}); }
   isPlaying = !isPlaying;
@@ -299,7 +730,11 @@ function nextSong() {
 }
 
 function prevSong() {
-  if (audio.currentTime > 3) { audio.currentTime = 0; return; }
+  if (getActiveCurrentTime() > 3) {
+    if (activeEngine === "youtube" && ytReady && ytPlayer) ytPlayer.seekTo(0, true);
+    else audio.currentTime = 0;
+    return;
+  }
   playSong((currentIndex - 1 + songs.length) % songs.length);
 }
 
@@ -358,6 +793,11 @@ function shuffleLiked() {
 =========================== */
 function changeVolume(val) {
   audio.volume = val / 100;
+  if (ytReady && ytPlayer && typeof ytPlayer.setVolume === "function") {
+    ytPlayer.setVolume(Number(val));
+    if (val == 0) ytPlayer.mute();
+    else ytPlayer.unMute();
+  }
   volumeBar.style.setProperty("--vol", val + "%");
   if (val == 0) volumeIcon.className = "fas fa-volume-mute";
   else if (val < 50) volumeIcon.className = "fas fa-volume-down";
@@ -388,7 +828,7 @@ function formatTime(s) {
 }
 
 audio.addEventListener("timeupdate", () => {
-  if (!audio.duration) return;
+  if (activeEngine !== "audio" || !audio.duration) return;
   const pct = (audio.currentTime / audio.duration) * 100;
   progressFill.style.width = pct + "%";
   currentTimeEl.textContent = formatTime(audio.currentTime);
@@ -397,41 +837,228 @@ audio.addEventListener("timeupdate", () => {
 });
 
 audio.addEventListener("ended", () => {
+  if (activeEngine !== "audio") return;
   if (isRepeat) { audio.currentTime = 0; audio.play(); }
   else nextSong();
 });
 
 function seekClick(e) {
   const rect = e.currentTarget.getBoundingClientRect();
-  const pct = (e.clientX - rect.left) / rect.width;
+  const pct = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+  if (activeEngine === "youtube" && ytReady && ytPlayer) {
+    const dur = ytPlayer.getDuration();
+    if (dur) {
+      ytPlayer.seekTo(pct * dur, true);
+      progressFill.style.width = pct * 100 + "%";
+      currentTimeEl.textContent = formatTime(pct * dur);
+    }
+    return;
+  }
   if (audio.duration) audio.currentTime = pct * audio.duration;
 }
 
 /* ===========================
    SEARCH
 =========================== */
-function handleSearch(query) {
-  const resultsEl = document.getElementById("searchResults");
-  if (!query.trim()) {
-    resultsEl.innerHTML = `<div class="search-hint"><i class="fas fa-search fa-3x"></i><p>Search karo koi bhi song, artist ya album!</p></div>`;
-    return;
-  }
-  const q = query.toLowerCase();
-  const filtered = songs.map((s, i) => ({ ...s, globalIndex: i }))
-    .filter(s => s.title.toLowerCase().includes(q) || s.artist.toLowerCase().includes(q) || s.album.toLowerCase().includes(q));
+function escapeHtml(str) {
+  return String(str).replace(/[&<>"']/g, ch => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;"
+  }[ch]));
+}
 
-  if (filtered.length === 0) {
-    resultsEl.innerHTML = `<div class="search-hint"><i class="fas fa-search fa-3x"></i><p>"${query}" nahi mila 😔</p></div>`;
+function renderSearchResultsUI() {
+  const resultsEl = document.getElementById("searchResults");
+  const { query, merged, nextPageToken, usedMode } = searchState;
+
+  if (merged.length === 0) {
+    resultsEl.innerHTML = `<div class="search-hint"><i class="fas fa-search fa-3x"></i><p>"${escapeHtml(query)}" nahi mila 😔</p></div>`;
     return;
   }
+
   resultsEl.innerHTML = `
-    <div class="search-results-title">"${query}" ke results (${filtered.length})</div>
+    <div class="search-results-title">"${escapeHtml(query)}" ke results (${merged.length}) <span class="search-api-badge ${usedMode === "yt" ? "yt" : ""}">${usedMode === "yt" ? "Full Songs • YouTube" : "30s Previews • iTunes"}</span></div>
     <table class="songs-table">
       <thead><tr><th>#</th><th>Title</th><th>Album</th><th><i class="fas fa-clock"></i></th></tr></thead>
       <tbody id="searchSongList"></tbody>
     </table>
+    ${nextPageToken ? `<div class="load-more-wrap"><button class="outline-btn" id="loadMoreBtn" onclick="loadMoreSearchResults()"><i class="fas fa-plus"></i> Load More Songs</button></div>` : ""}
   `;
-  renderSongTable("searchSongList", filtered, filtered.map(s => s.globalIndex));
+  renderSongTable("searchSongList", merged, merged.map(s => s.globalIndex));
+}
+
+async function fetchAndAppendSearchPage(isLoadMore = false) {
+  const token = activeSearchToken;
+  const trimmed = searchState.query;
+  const hasYtKey = Boolean(getYtApiKey());
+
+  if (hasYtKey) {
+    const { items: ytItems, nextPageToken } = await fetchYoutubeSongs(
+      trimmed,
+      25,
+      isLoadMore ? searchState.nextPageToken : ""
+    );
+    if (token !== activeSearchToken) return false;
+    searchState.nextPageToken = nextPageToken;
+    ytItems.forEach(item => {
+      const vid = item.id.videoId;
+      const sn = item.snippet || {};
+      const thumb = sn.thumbnails && (sn.thumbnails.high || sn.thumbnails.medium || sn.thumbnails.default);
+      const idx = registerYoutubeTrack(vid, sn.title, sn.channelTitle, thumb ? thumb.url : "");
+      const key = `yt|${vid}`;
+      if (!searchState.seenKeys.has(key)) {
+        searchState.seenKeys.add(key);
+        searchState.merged.push({ ...songs[idx], globalIndex: idx });
+      }
+    });
+    return true;
+  }
+
+  let pipedOk = false;
+  try {
+    const { items: pipedItems, nextpage } = await fetchPipedSongs(
+      trimmed,
+      25,
+      isLoadMore ? searchState.nextPageToken : ""
+    );
+    if (token !== activeSearchToken) return false;
+    if (pipedItems.length > 0) {
+      pipedOk = true;
+      searchState.nextPageToken = nextpage;
+      const allIds = pipedItems.map(p => p.videoId);
+      pipedItems.forEach((item, pos) => {
+        const backups = allIds.filter((id, j) => j !== pos).slice(0, 4);
+        const idx = registerYoutubeTrack(
+          item.videoId,
+          item.title,
+          item.artist,
+          `https://i.ytimg.com/vi/${item.videoId}/hqdefault.jpg`,
+          item.duration,
+          backups
+        );
+        const key = `yt|${item.videoId}`;
+        if (!searchState.seenKeys.has(key)) {
+          searchState.seenKeys.add(key);
+          searchState.merged.push({ ...songs[idx], globalIndex: idx });
+        }
+      });
+    }
+  } catch (_) {}
+
+  if (!pipedOk && !isLoadMore) {
+    searchState.usedMode = "itunes";
+    searchState.nextPageToken = null;
+    const apiTracks = await fetchItunesSongs(trimmed, 25);
+    if (token !== activeSearchToken) return false;
+    apiTracks.forEach(track => {
+      const idx = registerApiTrack(track);
+      const key = `${songs[idx].title.toLowerCase()}|${songs[idx].artist.toLowerCase()}`;
+      if (!searchState.seenKeys.has(key)) {
+        searchState.seenKeys.add(key);
+        searchState.merged.push({ ...songs[idx], globalIndex: idx });
+      }
+    });
+  }
+  return true;
+}
+
+async function loadMoreSearchResults() {
+  if (!searchState.nextPageToken) return;
+  const btn = document.getElementById("loadMoreBtn");
+  if (btn) {
+    btn.disabled = true;
+    btn.innerHTML = `<i class="fas fa-spinner fa-spin"></i> Loading...`;
+  }
+  try {
+    const ok = await fetchAndAppendSearchPage(true);
+    if (ok) renderSearchResultsUI();
+  } catch (_) {
+    if (btn) {
+      btn.disabled = false;
+      btn.innerHTML = `<i class="fas fa-plus"></i> Load More Songs`;
+    }
+    showToast("Aur songs load nahi ho paaye.", "error");
+  }
+}
+
+function handleSearch(query) {
+  const resultsEl = document.getElementById("searchResults");
+  const trimmed = query.trim();
+  clearTimeout(searchDebounceTimer);
+  const token = ++activeSearchToken;
+
+  if (!trimmed) {
+    resultsEl.innerHTML = `<div class="search-hint"><i class="fas fa-search fa-3x"></i><p>Search karo koi bhi song, artist ya YouTube link paste karo!</p></div>`;
+    return;
+  }
+
+  // Direct YouTube URL / Video ID pasted into Search (works without API key!)
+  const pastedYtId = extractYoutubeId(trimmed);
+  if (pastedYtId) {
+    const idx = registerYoutubeTrack(pastedYtId, `YouTube Song (${pastedYtId})`, "YouTube Full Track");
+    resultsEl.innerHTML = `
+      <div class="search-results-title">YouTube Link Ready <span class="search-api-badge yt">Full Song • YouTube</span></div>
+      <table class="songs-table">
+        <thead><tr><th>#</th><th>Title</th><th>Album</th><th><i class="fas fa-clock"></i></th></tr></thead>
+        <tbody id="searchSongList"></tbody>
+      </table>
+    `;
+    renderSongTable("searchSongList", [songs[idx]], [idx]);
+    fetch(`https://noembed.com/embed?url=https://www.youtube.com/watch?v=${pastedYtId}`)
+      .then(r => r.json())
+      .then(info => {
+        if (token !== activeSearchToken || !info || !info.title) return;
+        songs[idx].title = info.title;
+        if (info.author_name) songs[idx].artist = info.author_name;
+        renderSongTable("searchSongList", [songs[idx]], [idx]);
+      })
+      .catch(() => {});
+    return;
+  }
+
+  const q = trimmed.toLowerCase();
+  const localMatches = songs.map((s, i) => ({ ...s, globalIndex: i }))
+    .filter(s => s.title.toLowerCase().includes(q) || s.artist.toLowerCase().includes(q) || s.album.toLowerCase().includes(q));
+
+  searchState = {
+    query: trimmed,
+    merged: [],
+    seenKeys: new Set(),
+    nextPageToken: null,
+    usedMode: "yt"
+  };
+
+  localMatches.forEach(item => {
+    const key = item.youtubeId ? `yt|${item.youtubeId}` : `${item.title.toLowerCase()}|${item.artist.toLowerCase()}`;
+    if (!searchState.seenKeys.has(key)) {
+      searchState.seenKeys.add(key);
+      searchState.merged.push(item);
+    }
+  });
+
+  resultsEl.innerHTML = `
+    <div class="search-results-title">Searching "${escapeHtml(trimmed)}"... <span class="search-api-badge yt">Full Songs</span></div>
+    ${localMatches.length ? `
+      <table class="songs-table">
+        <thead><tr><th>#</th><th>Title</th><th>Album</th><th><i class="fas fa-clock"></i></th></tr></thead>
+        <tbody id="searchSongList"></tbody>
+      </table>
+    ` : `<div class="search-hint"><i class="fas fa-spinner fa-spin fa-2x"></i><p>Songs search ho rahe hain...</p></div>`}
+  `;
+  if (localMatches.length) {
+    renderSongTable("searchSongList", localMatches, localMatches.map(s => s.globalIndex));
+  }
+
+  searchDebounceTimer = setTimeout(async () => {
+    try {
+      const ok = await fetchAndAppendSearchPage(false);
+      if (ok && token === activeSearchToken) renderSearchResultsUI();
+    } catch (_) {
+      if (token !== activeSearchToken) return;
+      if (localMatches.length === 0) {
+        resultsEl.innerHTML = `<div class="search-hint"><i class="fas fa-wifi fa-3x"></i><p>Live search unavailable — local songs mein "${escapeHtml(trimmed)}" nahi mila.</p></div>`;
+      }
+    }
+  }, 400);
 }
 
 /* ===========================
@@ -510,7 +1137,7 @@ function setSleepTimer(minutes) {
   const ms = minutes * 60 * 1000;
   sleepEndTime = Date.now() + ms;
   sleepTimerId = setTimeout(() => {
-    audio.pause(); isPlaying = false; updatePlayIcon();
+    stopAllPlayback(); isPlaying = false; updatePlayIcon();
     showToast("💤 Sleep Timer: Music stopped!", "info");
     clearTimerUI(); renderAll();
   }, ms);
@@ -584,10 +1211,11 @@ function updateLyrics() {
 }
 
 function updateLyricsHighlight() {
-  if (!audio.duration) return;
+  const dur = getActiveDuration();
+  if (!dur) return;
   const lines = document.querySelectorAll(".lyric-line");
   if (!lines.length) return;
-  const pct = audio.currentTime / audio.duration;
+  const pct = getActiveCurrentTime() / dur;
   const activeIdx = Math.floor(pct * lines.length);
   lines.forEach((l, i) => {
     l.classList.toggle("active-line", i === activeIdx);
@@ -646,6 +1274,15 @@ function drawBars(data) {
    KEYBOARD SHORTCUTS
 =========================== */
 document.addEventListener("keydown", e => {
+  if (e.key === "Escape") {
+    closeSidebar();
+    closeSleepModal();
+    closeInfoModal();
+    closeYtModal();
+    closeAuthModal();
+    closeAccountModal();
+    closePremiumModal();
+  }
   if (e.target.tagName === "INPUT") return;
   if (e.code === "Space") { e.preventDefault(); togglePlay(); }
   else if (e.code === "ArrowRight") nextSong();
@@ -669,6 +1306,505 @@ document.querySelectorAll(".modal-overlay").forEach(overlay => {
 });
 
 /* ===========================
+   AUTH, ACCOUNT & PREMIUM QR
+=========================== */
+const AUTH_USERS_KEY = "spotify_clone_users";
+const AUTH_SESSION_KEY = "spotify_clone_current_user";
+const UPI_ID = "spotifyclone@upi";
+const TRIAL_DURATION_MS = 24 * 60 * 60 * 1000;
+let selectedPlan = { name: "Individual", price: 119, duration: "1 Month" };
+
+function normalizePhone(raw) {
+  let digits = String(raw || "").replace(/\D/g, "");
+  if (digits.length === 12 && digits.startsWith("91")) digits = digits.slice(2);
+  if (digits.length === 11 && digits.startsWith("0")) digits = digits.slice(1);
+  return digits;
+}
+
+function formatPhoneDisplay(phone) {
+  const clean = normalizePhone(phone);
+  return clean.length === 10 ? `+91 ${clean}` : (phone || "Not added");
+}
+
+function createOneDayTrial() {
+  const now = Date.now();
+  return {
+    active: true,
+    isTrial: true,
+    plan: "1-Day Free Trial",
+    price: 0,
+    duration: "24 Hours",
+    activatedAt: new Date(now).toISOString(),
+    expiresAt: now + TRIAL_DURATION_MS
+  };
+}
+
+function formatRemainingTrial(expiresAt) {
+  const diff = Math.max(0, (expiresAt || 0) - Date.now());
+  const hrs = Math.floor(diff / 3600000);
+  const mins = Math.floor((diff % 3600000) / 60000);
+  return `${hrs}h ${mins}m left`;
+}
+
+function findUserIndex(users, user) {
+  return users.findIndex(u =>
+    (user.phone && u.phone === user.phone) || (user.email && u.email === user.email)
+  );
+}
+
+function syncUserSubscription(user) {
+  if (!user || !user.premium) return user;
+  if (user.premium.isTrial && user.premium.expiresAt && Date.now() >= user.premium.expiresAt) {
+    user.premium = { ...user.premium, active: false, expired: true };
+    const users = getStoredUsers();
+    const idx = findUserIndex(users, user);
+    if (idx !== -1) {
+      users[idx].premium = user.premium;
+      saveStoredUsers(users);
+    }
+    try { localStorage.setItem(AUTH_SESSION_KEY, JSON.stringify(user)); } catch (_) {}
+  }
+  return user;
+}
+
+function getStoredUsers() {
+  try {
+    return JSON.parse(localStorage.getItem(AUTH_USERS_KEY) || "[]");
+  } catch (_) {
+    return [];
+  }
+}
+
+function saveStoredUsers(users) {
+  try { localStorage.setItem(AUTH_USERS_KEY, JSON.stringify(users)); } catch (_) {}
+}
+
+function getCurrentUser() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(AUTH_SESSION_KEY) || "null");
+    return syncUserSubscription(raw);
+  } catch (_) {
+    return null;
+  }
+}
+
+function setCurrentUser(user) {
+  try {
+    if (user) localStorage.setItem(AUTH_SESSION_KEY, JSON.stringify(user));
+    else localStorage.removeItem(AUTH_SESSION_KEY);
+  } catch (_) {}
+  updateAuthUI();
+}
+
+function updateAuthUI() {
+  const user = getCurrentUser();
+  const authBtn = document.getElementById("authBtn");
+  const premiumBtn = document.getElementById("premiumBtn");
+  if (!authBtn || !premiumBtn) return;
+
+  if (user) {
+    const initial = (user.name || user.phone || user.email || "U").trim().charAt(0).toUpperCase();
+    const firstName = (user.name || "User").trim().split(/\s+/)[0];
+    authBtn.className = "signup-btn user-pill";
+    authBtn.innerHTML = `<span class="user-avatar-dot">${escapeHtml(initial)}</span><span>${escapeHtml(firstName)}</span>`;
+    if (user.premium && user.premium.active) {
+      premiumBtn.classList.add("active-premium");
+      premiumBtn.innerHTML = user.premium.isTrial
+        ? `<i class="fas fa-gift"></i> <span>1-Day Free</span>`
+        : `<i class="fas fa-crown"></i> <span>Premium</span>`;
+    } else {
+      premiumBtn.classList.remove("active-premium");
+      premiumBtn.innerHTML = `<i class="fas fa-crown"></i> <span>Premium</span>`;
+    }
+  } else {
+    authBtn.className = "signup-btn";
+    authBtn.textContent = "Sign Up";
+    premiumBtn.classList.remove("active-premium");
+    premiumBtn.innerHTML = `<i class="fas fa-crown"></i> <span>Premium</span>`;
+  }
+}
+
+function handleAuthBtnClick() {
+  if (getCurrentUser()) openAccountModal();
+  else openAuthModal("signup");
+}
+
+function openAuthModal(tab = "signup") {
+  switchAuthTab(tab);
+  document.getElementById("authModal").classList.add("show");
+}
+
+function closeAuthModal() {
+  document.getElementById("authModal").classList.remove("show");
+}
+
+function switchAuthTab(tab) {
+  const isSignup = tab === "signup";
+  document.getElementById("tabSignupBtn").classList.toggle("active", isSignup);
+  document.getElementById("tabLoginBtn").classList.toggle("active", !isSignup);
+  document.getElementById("signupForm").style.display = isSignup ? "flex" : "none";
+  document.getElementById("loginForm").style.display = isSignup ? "none" : "flex";
+  document.getElementById("authModalTitle").innerHTML = isSignup
+    ? `<i class="fab fa-spotify" style="color:var(--green)"></i> Sign Up for Spotify`
+    : `<i class="fab fa-spotify" style="color:var(--green)"></i> Log In to Spotify`;
+}
+
+function handleSignup(e) {
+  e.preventDefault();
+  const name = document.getElementById("signupName").value.trim();
+  const phone = normalizePhone(document.getElementById("signupPhone").value);
+  const email = document.getElementById("signupEmail").value.trim().toLowerCase();
+  const password = document.getElementById("signupPassword").value;
+
+  if (!name) {
+    showToast("Apna poora naam daalein!", "error");
+    return false;
+  }
+  if (!/^\d{10}$/.test(phone)) {
+    showToast("Valid 10-digit mobile number daalein!", "error");
+    return false;
+  }
+  if (password.length < 6) {
+    showToast("Password kam se kam 6 characters ka hona chahiye!", "error");
+    return false;
+  }
+
+  const users = getStoredUsers();
+  const duplicate = users.find(u => (u.phone && u.phone === phone) || (email && u.email === email));
+  if (duplicate) {
+    showToast("Yeh mobile number ya email pehle se registered hai — Log In karein!", "info");
+    switchAuthTab("login");
+    document.getElementById("loginIdentifier").value = phone || email;
+    return false;
+  }
+
+  const trialPremium = createOneDayTrial();
+  const newUser = { name, phone, email, password, trialUsed: true, premium: trialPremium };
+  users.push(newUser);
+  saveStoredUsers(users);
+  setCurrentUser({ name, phone, email, trialUsed: true, premium: trialPremium });
+  document.getElementById("signupForm").reset();
+  closeAuthModal();
+  showToast(`🎁 Welcome ${name}! 1-Day Free Premium Trial (24 hrs) activate ho gaya!`, "success");
+  notifyOwner("SIGNUP + 1-Day Free Trial", {
+    name,
+    phone: formatPhoneDisplay(phone),
+    email: email || "Not linked",
+    plan: "1-Day Free Trial (24h)",
+    amount: "₹0",
+    ref: "Auto Trial"
+  });
+  return false;
+}
+
+function handleLogin(e) {
+  e.preventDefault();
+  const identifier = document.getElementById("loginIdentifier").value.trim();
+  const password = document.getElementById("loginPassword").value;
+  const phoneCand = normalizePhone(identifier);
+  const emailCand = identifier.toLowerCase();
+  const users = getStoredUsers();
+
+  if (users.length === 0) {
+    showToast("Is browser me koi account saved nahi hai — pehle Sign Up karein!", "error");
+    return false;
+  }
+
+  const account = users.find(u =>
+    (phoneCand.length === 10 && u.phone === phoneCand) ||
+    (emailCand && u.email === emailCand)
+  );
+  if (!account) {
+    showToast("Yeh Mobile/Email registered nahi hai — pehle Sign Up karein!", "error");
+    return false;
+  }
+  if (account.password !== password) {
+    showToast("Password galat hai! Sahi password daalein.", "error");
+    return false;
+  }
+
+  const matched = account;
+  setCurrentUser({
+    name: matched.name,
+    phone: matched.phone || "",
+    email: matched.email || "",
+    trialUsed: !!matched.trialUsed,
+    premium: matched.premium || null
+  });
+  document.getElementById("loginForm").reset();
+  closeAuthModal();
+  showToast(`👋 Welcome back, ${matched.name}!`, "success");
+  const planName = matched.premium && matched.premium.active ? matched.premium.plan : "Free Plan";
+  notifyOwner("LOGIN", {
+    name: matched.name,
+    phone: formatPhoneDisplay(matched.phone),
+    email: matched.email || "Not linked",
+    plan: planName,
+    amount: "-",
+    ref: "User Login"
+  });
+  return false;
+}
+
+function openAccountModal() {
+  const user = getCurrentUser();
+  if (!user) { openAuthModal("signup"); return; }
+  const initial = (user.name || "U").trim().charAt(0).toUpperCase();
+  document.getElementById("accountAvatar").textContent = initial;
+  document.getElementById("accountName").textContent = user.name;
+  document.getElementById("accountPhone").textContent = formatPhoneDisplay(user.phone);
+  document.getElementById("accountEmail").textContent = user.email || "No email linked";
+  document.getElementById("accountAuthStatus").textContent = user.phone ? "✅ Mobile Verified" : "Email Account";
+  document.getElementById("accountLikedCount").textContent = likedSongs.size + " songs";
+  const badge = document.getElementById("accountPlanBadge");
+  const detail = document.getElementById("accountPlanDetail");
+  const upgBtn = document.getElementById("accountUpgradeBtn");
+  if (user.premium && user.premium.active) {
+    if (user.premium.isTrial) {
+      badge.className = "plan-badge trial";
+      badge.textContent = "🎁 1-Day Free Trial";
+      detail.textContent = `1-Day Free Trial • ${formatRemainingTrial(user.premium.expiresAt)}`;
+      upgBtn.innerHTML = `<i class="fas fa-crown"></i> Upgrade After Trial`;
+    } else {
+      badge.className = "plan-badge premium";
+      badge.textContent = `👑 ${user.premium.plan} Premium`;
+      detail.textContent = `${user.premium.plan} (${user.premium.duration}) • Active`;
+      upgBtn.innerHTML = `<i class="fas fa-crown"></i> Change / Renew Plan`;
+    }
+  } else {
+    badge.className = "plan-badge";
+    badge.textContent = user.premium && user.premium.expired ? "Trial Ended • Free" : "Free Plan";
+    detail.textContent = user.premium && user.premium.expired ? "1-Day Trial Expired" : "Free (Basic)";
+    upgBtn.innerHTML = `<i class="fas fa-crown"></i> Upgrade to Premium`;
+  }
+  document.getElementById("accountModal").classList.add("show");
+}
+
+function closeAccountModal() {
+  document.getElementById("accountModal").classList.remove("show");
+}
+
+function logoutUser() {
+  setCurrentUser(null);
+  closeAccountModal();
+  showToast("Logged out successfully.", "info");
+}
+
+function updatePremiumTrialBanner() {
+  const user = getCurrentUser();
+  const box = document.getElementById("premiumTrialBox");
+  const desc = document.getElementById("premiumTrialDesc");
+  const btn = document.getElementById("premiumTrialBtn");
+  if (!box || !desc || !btn) return;
+
+  box.style.display = "flex";
+  if (!user) {
+    desc.textContent = "Mobile number se Sign Up karein aur 24 ghante ka Premium bilkul free paayein!";
+    btn.textContent = "Sign Up Free";
+    btn.disabled = false;
+  } else if (user.premium && user.premium.active && user.premium.isTrial) {
+    desc.textContent = `Aapka 1-Day Free Trial active hai (${formatRemainingTrial(user.premium.expiresAt)})`;
+    btn.textContent = "Active Now";
+    btn.disabled = true;
+  } else if (user.premium && user.premium.active) {
+    desc.textContent = `Aapka ${user.premium.plan} Premium active hai!`;
+    btn.textContent = "Subscribed";
+    btn.disabled = true;
+  } else if (!user.trialUsed) {
+    desc.textContent = "24 ghante ka 1-Day Free Trial bina payment ke turant chalu karein!";
+    btn.textContent = "Claim 1-Day Free";
+    btn.disabled = false;
+  } else {
+    desc.textContent = "1-Day Free Trial use ho chuka hai — neeche se plan chunein.";
+    btn.textContent = "Trial Used";
+    btn.disabled = true;
+  }
+}
+
+function handlePremiumTrialClick() {
+  const user = getCurrentUser();
+  if (!user) {
+    closePremiumModal();
+    openAuthModal("signup");
+    return;
+  }
+  if (user.trialUsed || (user.premium && user.premium.active)) return;
+  const trial = createOneDayTrial();
+  user.trialUsed = true;
+  user.premium = trial;
+  const users = getStoredUsers();
+  const idx = findUserIndex(users, user);
+  if (idx !== -1) {
+    users[idx].trialUsed = true;
+    users[idx].premium = trial;
+    saveStoredUsers(users);
+  }
+  setCurrentUser(user);
+  updatePremiumTrialBanner();
+  closePremiumModal();
+  showToast("🎁 1-Day Free Premium Trial (24 hrs) activate ho gaya!", "success");
+  notifyOwner("1-Day Free Trial Activated", {
+    name: user.name,
+    phone: formatPhoneDisplay(user.phone),
+    email: user.email || "Not linked",
+    plan: "1-Day Free Trial (24h)",
+    amount: "₹0",
+    ref: "Free Trial"
+  });
+}
+
+function openPremiumModal() {
+  backToPlans();
+  updatePremiumTrialBanner();
+  document.getElementById("premiumModal").classList.add("show");
+}
+
+function closePremiumModal() {
+  document.getElementById("premiumModal").classList.remove("show");
+}
+
+function backToPlans() {
+  document.getElementById("premiumPlansStep").style.display = "block";
+  document.getElementById("premiumQrStep").style.display = "none";
+}
+
+function selectPlan(name, price, duration) {
+  selectedPlan = { name, price, duration };
+  document.getElementById("qrPlanTitle").textContent = `${name} (${duration})`;
+  document.getElementById("qrPlanAmount").textContent = `₹${price}`;
+  document.getElementById("upiIdText").textContent = UPI_ID;
+  document.getElementById("upiRefInput").value = "";
+  document.getElementById("premiumPlansStep").style.display = "none";
+  document.getElementById("premiumQrStep").style.display = "block";
+  renderUpiQrCode(price, name);
+}
+
+function drawFallbackQrCanvas(seedText) {
+  const canvas = document.getElementById("upiQrCanvas");
+  const img = document.getElementById("upiQrImg");
+  if (!canvas) return;
+  img.style.display = "none";
+  canvas.style.display = "block";
+  const ctx = canvas.getContext("2d");
+  const size = 180;
+  const cells = 21;
+  const cell = Math.floor(size / cells);
+  const offset = Math.floor((size - cells * cell) / 2);
+  ctx.fillStyle = "#ffffff";
+  ctx.fillRect(0, 0, size, size);
+  ctx.fillStyle = "#000000";
+
+  const drawFinder = (r0, c0) => {
+    for (let r = 0; r < 7; r++) {
+      for (let c = 0; c < 7; c++) {
+        const border = r === 0 || r === 6 || c === 0 || c === 6;
+        const inner = r >= 2 && r <= 4 && c >= 2 && c <= 4;
+        if (border || inner) {
+          ctx.fillRect(offset + (c0 + c) * cell, offset + (r0 + r) * cell, cell, cell);
+        }
+      }
+    }
+  };
+  drawFinder(0, 0);
+  drawFinder(0, cells - 7);
+  drawFinder(cells - 7, 0);
+
+  let hash = 2166136261;
+  for (let i = 0; i < seedText.length; i++) {
+    hash ^= seedText.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  for (let r = 0; r < cells; r++) {
+    for (let c = 0; c < cells; c++) {
+      const inTopLeft = r < 8 && c < 8;
+      const inTopRight = r < 8 && c >= cells - 8;
+      const inBotLeft = r >= cells - 8 && c < 8;
+      if (inTopLeft || inTopRight || inBotLeft) continue;
+      hash ^= (r * 31 + c * 17);
+      hash = Math.imul(hash, 16777619);
+      if ((hash >>> 0) % 2 === 0) {
+        ctx.fillRect(offset + c * cell, offset + r * cell, cell, cell);
+      }
+    }
+  }
+}
+
+function renderUpiQrCode(price, planName) {
+  const upiUri = `upi://pay?pa=${UPI_ID}&pn=SpotifyClone&tn=${encodeURIComponent("Spotify " + planName)}&am=${price}&cu=INR`;
+  const img = document.getElementById("upiQrImg");
+  const canvas = document.getElementById("upiQrCanvas");
+  canvas.style.display = "none";
+  img.style.display = "block";
+  img.onerror = () => drawFallbackQrCanvas(upiUri);
+  img.src = `https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=${encodeURIComponent(upiUri)}`;
+}
+
+function copyUpiId() {
+  if (navigator.clipboard) navigator.clipboard.writeText(UPI_ID);
+  showToast(`UPI ID copied: ${UPI_ID}`, "info");
+}
+
+function confirmQrPayment() {
+  const ref = (document.getElementById("upiRefInput").value || "").trim() || ("UPI" + Date.now().toString().slice(-8));
+  const premiumData = {
+    active: true,
+    isTrial: false,
+    plan: selectedPlan.name,
+    price: selectedPlan.price,
+    duration: selectedPlan.duration,
+    ref,
+    activatedAt: new Date().toISOString()
+  };
+
+  let user = getCurrentUser();
+  if (!user) {
+    user = { name: "Premium Member", phone: "", email: "member@spotifyclone.local", trialUsed: true, premium: premiumData };
+  } else {
+    user.premium = premiumData;
+    const users = getStoredUsers();
+    const uIdx = findUserIndex(users, user);
+    if (uIdx !== -1) {
+      users[uIdx].premium = premiumData;
+      saveStoredUsers(users);
+    }
+  }
+  setCurrentUser(user);
+  closePremiumModal();
+  showToast(`👑 ${selectedPlan.name} Premium Activated! (Ref: ${ref})`, "success");
+  notifyOwner("SUBSCRIPTION ACTIVATED", {
+    name: user.name,
+    phone: formatPhoneDisplay(user.phone),
+    email: user.email || "Guest",
+    plan: `${selectedPlan.name} (${selectedPlan.duration})`,
+    amount: `₹${selectedPlan.price}`,
+    ref
+  });
+}
+
+/* ===========================
+   PRIVATE OWNER NOTIFICATION HOOK
+   (Credentials stay strictly on server via /api/notify)
+=========================== */
+function notifyOwner(eventType, details = {}) {
+  const payload = {
+    event: eventType,
+    name: details.name || "Unknown",
+    phone: details.phone || "-",
+    email: details.email || "-",
+    plan: details.plan || "Free Plan",
+    amount: details.amount || "-",
+    ref: details.ref || "-",
+    time: new Date().toLocaleString("en-IN")
+  };
+  fetch("/api/notify", {
+    method: "POST",
+    keepalive: true,
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload)
+  }).catch(() => {});
+}
+
+/* ===========================
    INIT
 =========================== */
 audio.volume = 0.7;
@@ -683,6 +1819,11 @@ audio.src = first.src;
 
 // Start visualizer (simulated until user clicks play)
 simulateVisualizer();
+
+// Initialize YouTube IFrame API, saved key badge & user session
+initYouTubeAPI();
+updateYtModalUI();
+updateAuthUI();
 
 // Render all
 renderAll();
